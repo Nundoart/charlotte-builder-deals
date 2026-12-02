@@ -1,6 +1,6 @@
 {
-  "reviewed": "2026-11-27",
-  "method": "Current official builder pages and current search-indexed official builder listings only. Third-party claims are excluded; unavailable terms are not inferred. Official-source verification completed November 27, 2026.",
+  "reviewed": "2026-12-01",
+  "method": "Current official builder pages and current search-indexed official builder listings only. Third-party claims are excluded; unavailable terms are not inferred. Late official-source verification completed December 1, 2026.",
   "offers": [
     {
       "id": "true-preferred-lender-credit",
@@ -13,10 +13,10 @@
         "closing"
       ],
       "kind": "historical",
-      "source": "https://www.truehomes.com/faqs",
+      "source": "https://www.truehomes.com/financing",
       "sourceName": "True Homes",
       "detail": "True Homes' current official FAQ financing paragraph lists preferred-lender benefits but no longer reproduces the prior $2,000 lender credit toward closing costs or cash to close. Removal from the current page is not proof of cancellation or loss of a benefit already secured by a buyer. Current credit amount, eligible communities, lender requirement, note rate, APR, loan type, score, down payment, contract deadline, closing deadline and stacking terms are unavailable. The prior amount is retained only in audit history and excluded from the live comparison.",
-      "checked": "2026-11-26",
+      "checked": "2026-12-01",
       "published": null,
       "end": null,
       "start": null,
@@ -25,10 +25,10 @@
       "apr": null,
       "amount": null,
       "loan": "Current promotional loan terms unavailable",
-      "lender": "Current offer-specific preferred-lender requirement unavailable",
+      "lender": "More Life Mortgage is the affiliated preferred lender; use is not required to purchase",
       "flags": [],
-      "terms": "Prior $2,000 paragraph no longer reproduced · current amount and deadlines unavailable",
-      "access": "Full current official FAQ financing paragraph reviewed late November 25; prior credit text absent",
+      "terms": "Current credit amount, rate, APR and deadlines unavailable · More Life Mortgage is optional for purchase",
+      "access": "Full current official financing page reviewed December 1; More Life Mortgage is named, but no current credit amount or promotional rate is published",
       "extraSources": [
         {
           "name": "True Homes financing",
@@ -121,7 +121,7 @@
       "source": "https://www.drbhomes.com/drbhomes/find-your-home/communities/north-carolina/charlotte",
       "sourceName": "DRB Homes",
       "detail": "DRB Homes' current official Charlotte regional financing disclosure advertises a 4.99% FHA 5/1 ARM with a 6.679% APR through Acrisure Mortgage on select homes. The published illustration uses a $400,000 price, $392,755 loan, 3.5% down and a 640 FICO score. The initial rate is fixed for five years, then adjusts annually using the one-year Treasury CMT plus a 2% margin. The first and periodic adjustment caps are one percentage point and the lifetime cap is five percentage points, for a 9.99% maximum rate. The builder-funded government-loan commitment is subject to funds, full underwriting approval and a completed rate lock. Buyers must close before the forward commitment expires, but the public disclosure does not state that expiration date, a contract deadline, exact eligible homes or stacking terms; those fields remain unavailable.",
-      "checked": "2026-11-26",
+      "checked": "2026-12-01",
       "published": null,
       "start": null,
       "end": null,
@@ -149,15 +149,15 @@
         "Iredell",
         "Gaston"
       ],
-      "offer": "Community update · River Point and Withrow Heights actively listed · Leigh Park Final Opportunity",
+      "offer": "Community update · 14 listed communities · River Point and Withrow Heights active · Leigh Park Final Opportunity",
       "tags": [
         "status"
       ],
       "kind": "official",
       "source": "https://www.drbhomes.com/drbhomes/find-your-home/communities/north-carolina/charlotte",
       "sourceName": "DRB Homes",
-      "detail": "DRB's current Charlotte directory lists River Point and Withrow Heights with active pricing and available-home information rather than a Coming Soon label. Withrow Heights currently shows pricing from $319,900. Leigh Park remains Final Opportunity. No Charlotte-region DRB community is labeled Sold Out on the reviewed directory; absence is not treated as proof of availability.",
-      "checked": "2026-11-26",
+      "detail": "DRB's current Charlotte directory lists 14 communities. River Point and Withrow Heights have active pricing and available-home information rather than a Coming Soon label, while Leigh Park is labeled Final Opportunity. No Charlotte-region DRB community is labeled Sold Out or Coming Soon on the reviewed directory; absence is not treated as proof of availability.",
+      "checked": "2026-12-01",
       "published": null,
       "start": null,
       "end": null,
@@ -168,8 +168,8 @@
       "loan": "Not applicable",
       "lender": "Not applicable",
       "flags": [],
-      "terms": "Current official directory · River Point active · Withrow Heights active/priced · Leigh Park Final Opportunity · no sold-out DRB label identified",
-      "access": "Full current official Charlotte directory and community pages reviewed November 26",
+      "terms": "14 current directory listings · River Point active · Withrow Heights active/priced · Leigh Park Final Opportunity · no Sold Out or Coming Soon label identified",
+      "access": "Full current official Charlotte directory and community pages reviewed November 29",
       "extraSources": [
         {
           "name": "Leigh Park",
@@ -444,7 +444,7 @@
       "counties": [
         "Mecklenburg"
       ],
-      "offer": "4.990% Conventional 7/6 ARM · 5.968%–6.013% APR · up to $20,000 savings",
+      "offer": "4.990% Conventional 7/6 ARM · 5.997% APR on current visible examples · up to $20,000 savings",
       "tags": [
         "rate",
         "price"
@@ -452,22 +452,22 @@
       "kind": "official",
       "source": "https://www.pulte.com/homes/north-carolina/charlotte/charlotte/mallard-park-211379",
       "sourceName": "Pulte Homes",
-      "detail": "Pulte's current official Mallard Park inventory displays a 4.990% Conventional 7/6 ARM on select quick move-ins. Current visible homesite examples span 5.968% to 6.013% APR, with intermediate examples at 5.997%, 5.998% and 6.012%, and show up to $20,000 in savings. The rate is fixed for seven years and then adjusts every six months. Pulte Mortgage is required for the Builder Forward Commitment rate but not to purchase. A universal contract deadline, closing deadline, adjustment caps, index, margin, owner-occupancy rule and stacking terms remain unavailable.",
-      "checked": "2026-11-27",
+      "detail": "Pulte's current official Mallard Park inventory displays a 4.990% Conventional 7/6 ARM with 5.997% APR on the currently visible community examples and up to $20,000 in savings. The rate is fixed for seven years and then adjusts every six months. Pulte Mortgage is required for the Builder Forward Commitment rate but not to purchase. A universal contract deadline, closing deadline, adjustment caps, index, margin, owner-occupancy rule and stacking terms remain unavailable.",
+      "checked": "2026-12-01",
       "published": null,
       "end": null,
       "start": null,
       "close": null,
       "rate": 4.99,
-      "apr": 5.968,
+      "apr": 5.997,
       "amount": 20000,
       "loan": "Conventional 7/6 ARM · 20% down and 780 FICO used in published illustration · fixed seven years then adjusts every six months",
       "lender": "Pulte Mortgage required for the BFC rate; not required to purchase",
       "flags": [
         "move"
       ],
-      "terms": "Select quick move-ins · visible APR range 5.968%–6.013% · Pulte Mortgage/BFC · deadlines and stacking unavailable",
-      "access": "Current official Mallard Park inventory and financing disclosures reviewed November 27",
+      "terms": "Select quick move-ins · current visible examples 5.997% APR · Pulte Mortgage/BFC · deadlines and stacking unavailable",
+      "access": "Current official Mallard Park inventory and financing disclosures reviewed December 1",
       "extraSources": [
         {
           "name": "Mallard Park",
@@ -507,7 +507,7 @@
       "source": "https://www.pulte.com/homes/north-carolina/charlotte/charlotte/mallard-park-211379",
       "sourceName": "Pulte Homes",
       "detail": "Pulte's current official Mallard Park pages advertise up to $20,000 for the buyer to use as their choice on select quick-move-in homes. The public offer panel does not define the permitted uses, eligible homesites, lender requirement, loan conditions, credit score, contract deadline, closing deadline or whether it may be combined with the separate homesite-specific mortgage rates and price savings. Those terms remain unavailable, and the amounts are not combined in this comparison.",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "published": null,
       "end": null,
       "start": null,
@@ -775,10 +775,10 @@
         "rate"
       ],
       "kind": "official",
-      "source": "https://proddamintegration.mihomes.com/new-homes/north-carolina/charlotte-metro/incentives/lower-monthly-payments-2026",
+      "source": "https://www.mihomes.com/new-homes/north-carolina/charlotte-metro/incentives/lower-monthly-payments-2026",
       "sourceName": "M/I Homes",
       "detail": "M/I Homes' current official Lower Monthly Payments page advertises a 5.25% fixed rate with a 6.039% APR on a 30-year FHA loan for select Charlotte-area quick move-in homes. The illustration uses a $350,000 sales price, $337,750 base loan amount, $343,660 financed amount including 1.75% upfront mortgage insurance, 3.5% down and a 640 minimum credit score. The program applies to new contracts written on or after November 9 and by December 1, 2026; homes must close by December 31. Buyers must finance through M/I Financial, occupy the home as a primary residence, apply within 48 hours of contract signing and satisfy FHA county loan limits. Cancellations, rewrites and transfers are excluded.",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "published": null,
       "end": "2026-12-01",
       "start": "2026-11-09",
@@ -792,7 +792,7 @@
         "move"
       ],
       "terms": "Contract Nov. 9–Dec. 1 · close by Dec. 31 · select QMI · 640 minimum score · 3.5% down · no rewrites or transfers",
-      "access": "Current official M/I Homes Charlotte incentive terms reverified November 27",
+      "access": "Full current official M/I Homes Charlotte incentive and legal terms reverified late December 1",
       "extraSources": [],
       "deadlineType": "Contract deadline",
       "tag": "rate"
@@ -811,7 +811,7 @@
       "source": "https://www.mihomes.com/new-homes/north-carolina/charlotte-metro/incentives/lower-monthly-payments-2026",
       "sourceName": "M/I Homes",
       "detail": "M/I Homes' current official Lower Monthly Payments page advertises a 4.875% Conventional 7/6 ARM with a 5.763% APR on select Charlotte-area quick move-in homes. The illustration assumes 20% down. The rate is fixed for 84 payments, then adjusts every six months using the 30-day average SOFR index plus a 2.75% margin. The first adjustment may move by up to five percentage points; later six-month adjustments are capped at one point, with a 2.75% lifetime minimum and 9.875% lifetime maximum. The program applies to new contracts through December 1, 2026 and requires closing by December 31, financing through M/I Financial, primary occupancy and a mortgage application within 48 hours. Cancellations, rewrites and transfers are excluded. The current legal text does not state a universal minimum credit score, so it remains unavailable.",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "published": null,
       "end": "2026-12-01",
       "start": "2026-11-09",
@@ -825,7 +825,7 @@
         "move"
       ],
       "terms": "Contract by Dec. 1 · close by Dec. 31 · select QMI · 20% down illustration · adjusts after 84 months · no rewrites or transfers",
-      "access": "Current official M/I Homes Charlotte incentive terms reverified November 27",
+      "access": "Full current official M/I Homes Charlotte incentive and legal terms reverified late December 1",
       "extraSources": [],
       "deadlineType": "Contract deadline",
       "tag": "rate"
@@ -889,7 +889,7 @@
       "source": "https://www.mihomes.com/new-homes/north-carolina/charlotte-metro/incentives/lower-monthly-payments-2026",
       "sourceName": "M/I Homes",
       "detail": "M/I Homes' current official Lower Monthly Payments page advertises up to 3% of base price toward allowable closing costs when financing through M/I Financial. Contracts must be written by December 1, 2026 and homes must close by December 31. The contribution may vary by home and community, remains subject to lender and agency limits, and does not replace the buyer's required down payment or upfront mortgage-insurance premium. The page does not publish a universal dollar cap, exact eligible-home list or stacking rule; those terms remain unavailable.",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "published": null,
       "start": null,
       "end": "2026-12-01",
@@ -901,7 +901,7 @@
       "lender": "M/I Financial, LLC required",
       "flags": [],
       "terms": "Contract by Dec. 1 · close by Dec. 31 · up to 3% of base price · lender/agency contribution limits apply",
-      "access": "Current official M/I Homes Charlotte incentive terms reverified November 27",
+      "access": "Full current official M/I Homes Charlotte incentive and legal terms reverified late December 1",
       "extraSources": [],
       "deadlineType": "Contract deadline",
       "tag": "closing"
@@ -1052,7 +1052,7 @@
       "source": "https://www.davidweekleyhomes.com/promo/50th-anniversary-charlotte",
       "sourceName": "David Weekley Homes",
       "detail": "David Weekley's current Half a Century of Home Sweet Home program offers one incentive equal to 7% of the final sales price, capped at $40,000, on select Charlotte-area quick move-in homes. The incentive may be used either as a home discount or as a financing incentive; the alternatives are not additive. Purchase agreements must be signed November 1–December 6, 2026 and eligible homes must close by December 22. Financing-incentive use requires Grace Home Lending and is subject to lender and regulatory seller-contribution limits. The offer must be presented before signing, excludes prior contracts, lot premiums and options, and cannot be combined with another offer. The public terms do not publish a note rate, APR, loan type, term, minimum score, down payment or complete eligible-home list, so those fields remain unavailable. The headline language is broader than the financing disclosure, so lender requirements for the pure discount path should be confirmed with the builder.",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "published": null,
       "start": "2026-11-01",
       "end": "2026-12-06",
@@ -1086,7 +1086,7 @@
       "source": "https://www.davidweekleyhomes.com/promo/preferred-lender-credit-charlotte",
       "sourceName": "David Weekley Homes",
       "detail": "David Weekley offers up to $5,000 toward closing costs or a mortgage-rate buydown on a Charlotte-area home purchased between April 29 and December 31, 2026 when the buyer finances with Grace Home Lending and qualifies. The two uses are alternatives rather than separate stackable amounts. The offer must be presented before signing. The official terms do not state a specific rate, APR, loan type, minimum credit score, eligible-address list or required closing date, so those items remain unavailable.",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "published": null,
       "end": "2026-12-31",
       "start": "2026-04-29",
@@ -1121,7 +1121,7 @@
       "source": "https://www.davidweekleyhomes.com/promo/hometown-heroes-hardy-pond",
       "sourceName": "David Weekley Homes",
       "detail": "Eligible active medical professionals, firefighters, police officers, teachers and military personnel may receive $2,500 at Hardy Pond or Hardy Pond Townhomes. The buyer must sign a purchase agreement August 1–December 1, 2026, close by December 31 and provide proof of employment. At contract, the buyer must choose to use the incentive toward a home discount, design selections or closing costs; the uses are alternatives and the offer cannot be combined with another promotion. Grace Home Lending is required only when the incentive is used for closing costs. No promotional rate or APR is stated.",
-      "checked": "2026-11-16",
+      "checked": "2026-12-01",
       "published": null,
       "end": "2026-12-01",
       "start": "2026-08-01",
@@ -1156,7 +1156,7 @@
       "source": "https://www.davidweekleyhomes.com/promo/hometown-heroes-westwood-reserve",
       "sourceName": "David Weekley Homes",
       "detail": "Eligible active medical professionals, firefighters, police officers, teachers and military personnel may receive $2,500 in flex dollars at Westwood Reserve. The buyer must sign a purchase agreement October 1–December 1, 2026, close by December 31 and provide proof of current qualifying employment before signing. At contract, the buyer must choose to use the incentive toward a home discount, Design Center selections or closing costs; the uses are alternatives and the offer cannot be combined with another promotion. Grace Home Lending is required only when the incentive is used for closing costs. No promotional rate or APR is stated.",
-      "checked": "2026-11-16",
+      "checked": "2026-12-01",
       "published": null,
       "end": "2026-12-01",
       "start": "2026-10-01",
@@ -1374,7 +1374,7 @@
       "source": "https://www.eastwoodhomes.com/special-offers",
       "sourceName": "Eastwood Homes",
       "detail": "Eastwood's current official Specials page advertises up to $5,000 toward closing costs on select Chasewood homes and a separate up-to-$3,500 closing-cost panel for select Enclave at Riverdale homes. The prior broad Robinson Oaks and Carrington tiers are no longer reproduced on the current page and are not carried forward. The page does not publish a promotional rate, APR, loan type, score, down payment, contract deadline, closing deadline, exact eligible-home list or stacking rule for these two panels. No omitted term is inferred.",
-      "checked": "2026-11-27",
+      "checked": "2026-11-29",
       "published": null,
       "end": null,
       "start": null,
@@ -1407,7 +1407,7 @@
       "source": "https://www.eastwoodhomes.com/special-offers",
       "sourceName": "Eastwood Homes",
       "detail": "Eastwood's current official Specials page advertises a side-by-side refrigerator, washer and dryer, and window blinds on select homes in seven Charlotte-area communities: Caldwell Forest, Ashton Park, Bryton Crossing Townhomes, Blythe Mill Townhomes, Norman Creek, Harrisburg Village Townhomes and Robinson Oaks. Norman Creek Townhomes is no longer listed in this panel. Dollar value, lender, loan conditions, deadlines and stacking remain unavailable.",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "published": null,
       "end": null,
       "start": null,
@@ -1691,7 +1691,7 @@
       "source": "https://mattamyhomes.com/north-carolina/charlotte/promos/hometown-heroes",
       "sourceName": "Mattamy Homes",
       "detail": "Mattamy's current Hometown Heroes page offers a $2,000 incentive on select greater-Charlotte homes for qualifying active-duty military, veterans, firefighters, law-enforcement officers, EMTs, paramedics and teachers. Proof of eligibility is required, and the program is limited to one incentive per household. The controlling legal terms state that qualifying purchase agreements must be signed from October 24, 2024 through December 31, 2027. The page does not publish a promotional rate, APR, closing deadline or complete stacking rules; some transactions may require designated lenders or closing agents, but none is named in the public offer.",
-      "checked": "2026-11-16",
+      "checked": "2026-12-01",
       "published": null,
       "end": "2027-12-31",
       "start": "2024-10-24",
@@ -1762,7 +1762,7 @@
       "source": "https://www.meritagehomes.com/meritage-difference/closing-ready-guarantee",
       "sourceName": "Meritage Homes",
       "detail": "Meritage's official Closing-Ready Guarantee says an eligible home will be ready to close within 60 days of signing the Purchase and Sale Agreement. If it is not, Meritage will reimburse up to $5,000 of expenses related to the delay. Current official pages display the guarantee at Galloway Ridge, Rocky River Towns, Walnut Reserve, Harper Landing, Calico Creek, Nelson's Creek, Sutter's Mill and Seattle Crossing; Rocky River Towns, Harper Landing and Calico Creek explicitly repeat the up-to-$5,000 reimbursement for delays Meritage causes. The public pages do not provide a complete eligible-home list, qualifying-expense definition, claim procedure, lender or loan requirement, credit-score requirement, program start date or end date. Those terms remain unavailable rather than inferred.",
-      "checked": "2026-11-07",
+      "checked": "2026-12-01",
       "published": null,
       "end": null,
       "start": null,
@@ -1836,7 +1836,7 @@
       "source": "https://www.meritagehomes.com/state/nc/charlotte/buffalo-ridge",
       "sourceName": "Meritage Homes",
       "detail": "Current official Meritage community pages advertise homes with a washer, dryer, refrigerator and whole-home window blinds at Buffalo Ridge, Crossrail Station, Galloway Ridge, Rocky River Towns, Walnut Reserve, Harper Landing, Calico Creek, Nelson's Creek, Sutter's Mill and Seattle Crossing. The Galloway Ridge, Rocky River Towns, Walnut Reserve, Harper Landing, Calico Creek and Nelson's Creek pages also show floorplans currently under construction. Grove Mill advertises the same package but remains Coming Soon rather than actively selling. The public pages do not publish a dollar value, complete eligible-homesite list, lender or loan requirement, contract deadline, closing deadline or stacking rule. Those terms remain unavailable rather than inferred.",
-      "checked": "2026-11-07",
+      "checked": "2026-12-01",
       "published": null,
       "end": null,
       "start": null,
@@ -2298,7 +2298,7 @@
       "source": "https://www.davidweekleyhomes.com/promo/design-it-your-way-hardy-pond",
       "sourceName": "David Weekley Homes",
       "detail": "David Weekley's official Hardy Pond promotion offers half off up to $40,000 in eligible Design Center selections and flex options, for a maximum $20,000 discount, on to-be-built homes contracted November 1–December 31, 2026. Selections must be made through the David Weekley Homes Design Center in Charlotte, the buyer pays any amount above the incentive, and the offer is not valid with another promotion or a previously written contract. The public terms do not publish a closing deadline, eligible-lot list, lender requirement, rate, APR, down payment or credit-score requirement; those details remain unavailable.",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "published": null,
       "start": "2026-11-01",
       "end": "2026-12-31",
@@ -2343,7 +2343,7 @@
       "source": "https://www.davidweekleyhomes.com/promo/design-it-your-way-whitley-preserve-park-collection",
       "sourceName": "David Weekley Homes",
       "detail": "David Weekley's current official Whitley Preserve – Park Collection page offers half off up to $40,000 in Design Center selections and flex options, capped at a $20,000 discount, on eligible to-be-built homes purchased through December 31, 2026. Selections must be made through the Charlotte Design Center, lot premiums are excluded, the offer must be presented before contract, and it cannot be combined with another offer or used on a prior contract.",
-      "checked": "2026-11-20",
+      "checked": "2026-12-01",
       "published": null,
       "end": "2026-12-31",
       "start": null,
@@ -2419,7 +2419,7 @@
       "source": "https://www.smithdouglas.com/homes/charlotte-nc",
       "sourceName": "Smith Douglas Homes",
       "detail": "Smith Douglas' current official inventory pages label four specific homes—4236 Ruth Creek Court in Sunset Meadows, 6011 Old Plank Road in Dawson Landing, 2312 Painted Trail in Catawba Trace and 628 Cooley Drive in Winecoff—as eligible for a 4.75% 5/1 ARM or a separate 5.5% 30-year fixed option. Dawson eligibility moved from 5975 to 6011 Old Plank Road. The public pages do not publish a matching APR, loan type for the fixed rate, lender requirement, score, down payment, points, adjustment terms, deadline, closing-cost credit or stacking rule. Older 4.99% legal disclosures are not used to fill these gaps.",
-      "checked": "2026-11-23",
+      "checked": "2026-12-01",
       "published": null,
       "start": null,
       "end": null,
@@ -2479,7 +2479,7 @@
         "Rowan",
         "Iredell"
       ],
-      "offer": "Community update · 8 selling/grand opening · 4 coming soon · 2 sold out · 35 available homes",
+      "offer": "Community update · 8 selling/grand opening · 4 coming soon · 2 sold out · 36 available homes",
       "tags": [
         "status"
       ],
@@ -2487,7 +2487,7 @@
       "source": "https://www.smithdouglas.com/communities/charlotte-nc",
       "sourceName": "Smith Douglas Homes",
       "detail": "Smith Douglas Homes' current Charlotte market page lists 14 communities. Dawson Landing, Rowe Crossing, Catawba Trace, Winecoff, Paw Creek, Ember Glen, Cedar Meadows and Sunset Meadows are Grand Opening or Now Selling. Rogers Pond, Vistas at Cramerton, Miranda Road and Highland Grove are Coming Soon. Country Club Village and Hickory Glen are labeled Sold Out. The Charlotte-city directory independently confirms Paw Creek as Grand Opening and Now Selling, Miranda Road as Coming Soon, and Hickory Glen as Sold Out. Builder labels are preserved without inferring availability at individual homesites.",
-      "checked": "2026-11-26",
+      "checked": "2026-12-01",
       "published": null,
       "start": null,
       "end": null,
@@ -2498,8 +2498,8 @@
       "loan": "Community-status record only",
       "lender": "Not applicable",
       "flags": [],
-      "terms": "14 communities · 35 available homes · 8 selling/grand opening · 4 coming soon · Country Club Village and Hickory Glen Sold Out",
-      "access": "Current official Charlotte market directory and inventory count reviewed November 26",
+      "terms": "14 communities · 36 available homes · 8 selling/grand opening · 4 coming soon · Country Club Village and Hickory Glen Sold Out",
+      "access": "Current official Charlotte market, city and inventory directories reviewed December 1",
       "extraSources": [
         {
           "name": "Google Maps directions",
@@ -2554,7 +2554,7 @@
       "source": "https://www.smithdouglas.com/communities/charlotte-nc",
       "sourceName": "Smith Douglas Homes",
       "detail": "Smith Douglas continues to advertise Ridgeland Mortgage's 4.99% FHA/VA 5/1 ARM with a 6.636% APR on select Charlotte-area homes. The initial rate is fixed for five years and may adjust every 12 months after month 60 through month 120, with a maximum one-percentage-point annual increase. The fully indexed rate uses the daily one-year Treasury index plus a 1.75% margin. Published eligibility requires owner occupancy, a minimum 660 FICO and maximum 96.5% loan-to-value ratio. Ridgeland Mortgage is required. The current public disclosure does not state a contract deadline, closing deadline, complete eligible-homesite list, later adjustment caps beyond month 120, lifetime cap or stacking rule. Dawson Landing, Paw Creek and Ember Glen are Grand Opening; Sunset Meadows is Now Selling; Miranda Road and Rogers Pond are Coming Soon. Hickory Glen's current community page and regional directory now both label the community Sold Out; older descriptive copy mentioning a final home is treated as stale rather than current availability.",
-      "checked": "2026-11-23",
+      "checked": "2026-12-01",
       "published": "2026-09-08",
       "end": null,
       "start": null,
@@ -2646,13 +2646,13 @@
       "counties": [
         "Mecklenburg"
       ],
-      "offer": "Community update · 5 Charlotte-city inventory communities · 44 inventory homes · regional directory 350 homes · Falls Cove Sold Out",
+      "offer": "Community update · 30 inventory communities · 250 inventory homes · regional directory 350 homes · Falls Cove Sold Out",
       "tags": [],
       "kind": "official",
       "source": "https://www.drhorton.com/north-carolina/charlotte/inventory",
       "sourceName": "D.R. Horton",
-      "detail": "D.R. Horton's current Charlotte-city inventory directory reports five communities and 44 homes for sale. Its separate Charlotte regional directory reports 350 homes, labels Falls Cove Sold Out and Ashenwood Commons Coming Soon, and lists other Now Selling, New Model Open and Final Opportunities communities. Both official counts are preserved because the builder presents them on different directory views; neither is treated as a sales total. Community map locations remain based on builder-published addresses.",
-      "checked": "2026-11-27",
+      "detail": "D.R. Horton's current Charlotte inventory directory reports 30 communities and 250 homes for sale. Its separate Charlotte regional directory reports 350 homes, labels Falls Cove Sold Out and Ashenwood Commons Coming Soon, and lists other Now Selling, New Model Open and Final Opportunities communities. Both official counts are preserved because the builder presents them on different directory views; neither is treated as a sales total. Community map locations remain based on builder-published addresses.",
+      "checked": "2026-12-01",
       "published": null,
       "end": null,
       "start": null,
@@ -2665,8 +2665,8 @@
       "flags": [
         "move"
       ],
-      "terms": "5 Charlotte-city inventory communities · 44 inventory homes · broader regional directory 350 homes · Falls Cove Sold Out · Ashenwood Commons Coming Soon",
-      "access": "Current official Charlotte-city inventory and regional status directories reviewed November 27",
+      "terms": "30 inventory communities · 250 inventory homes · broader regional directory 350 homes · Falls Cove Sold Out · Ashenwood Commons Coming Soon",
+      "access": "Current official Charlotte inventory and regional status directories reviewed December 1",
       "extraSources": [
         {
           "name": "D.R. Horton Charlotte communities",
@@ -2717,7 +2717,7 @@
       "source": "https://www.smithdouglas.com/communities/charlotte-nc/charlotte",
       "sourceName": "Smith Douglas Homes",
       "detail": "Smith Douglas's current Charlotte community directory separately advertises a limited-time 4.99% fixed-rate offer for FHA or VA financing on select locations and homesites. The preferred lender is required. Published eligibility states a minimum 620 FICO, 3.5% down for FHA or zero down for eligible VA borrowers. The builder does not publish the APR, contract deadline, closing deadline, complete eligible-homesite list, lender name, lock period, points, example loan amount or stacking rules for this fixed-rate offer, so those fields remain unavailable. This is distinct from the separately advertised 4.99% FHA/VA 5/1 ARM with a 6.636% APR.",
-      "checked": "2026-11-16",
+      "checked": "2026-12-01",
       "published": "2026-05-21",
       "end": null,
       "start": null,
@@ -2836,7 +2836,7 @@
       "source": "https://www.eastwoodhomes.com/special-offers",
       "sourceName": "Eastwood Homes",
       "detail": "Eastwood's current Big Red Bow event advertises below-market interest rates on select homes at 16 Charlotte-area communities, including nine eligible Blythe Mill Townhomes homes in the current panel. Buyers must purchase by December 31, 2026. The public panel does not publish the note rate, APR, loan type, lender, minimum score, down payment, closing deadline, points or stacking rule.",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "published": null,
       "end": "2026-12-31",
       "start": null,
@@ -2872,7 +2872,7 @@
       "source": "https://www.eastwoodhomes.com/special-offers",
       "sourceName": "Eastwood Homes",
       "detail": "Eastwood's Big Red Bow event advertises up to $20,000 in Design Options on select Chasewood homes and up to $15,000 on select Rock Creek homes purchased by December 31, 2026. The public panels do not state a lender requirement, cash value, loan condition, closing deadline, eligible-homesite list or stacking rule.",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "published": null,
       "end": "2026-12-31",
       "start": null,
@@ -2907,7 +2907,7 @@
       "source": "https://www.eastwoodhomes.com/special-offers",
       "sourceName": "Eastwood Homes",
       "detail": "Eastwood's current Big Red Bow panel offers a side-by-side refrigerator, washer and dryer on select homes at Founders Landing 55+ purchased by December 31, 2026. Robinson Oaks and window blinds are not listed in this panel today and are not carried forward. The public panel does not publish a dollar value, lender requirement, loan condition, closing deadline or stacking rule.",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "published": null,
       "end": "2026-12-31",
       "start": null,
@@ -2943,7 +2943,7 @@
       "source": "https://www.eastwoodhomes.com/special-offers",
       "sourceName": "Eastwood Homes",
       "detail": "The prior panel is not reproduced on Eastwood's current official Specials page as of November 25, 2026. Its earlier wording is retained only for audit history and is excluded from the current comparison. Current amount, eligibility, lender conditions, financing terms and deadlines are unavailable.",
-      "checked": "2026-11-25",
+      "checked": "2026-11-29",
       "published": null,
       "end": "2026-12-31",
       "start": null,
@@ -2979,7 +2979,7 @@
       "source": "https://www.eastwoodhomes.com/special-offers",
       "sourceName": "Eastwood Homes",
       "detail": "Eastwood's current official Specials page lists Bryton Crossing Townhomes in both its Charlotte below-market-rate panel and its separate eight-community refrigerator, washer/dryer and blinds package panel. Because the current page does not expressly state that the two promotions stack, this record preserves them as separate available panels rather than promising a combined benefit. Exact rate, APR, lender, loan type, score, down payment, package value, closing deadline, eligible homesites and stacking terms remain unavailable.",
-      "checked": "2026-11-25",
+      "checked": "2026-11-29",
       "published": null,
       "end": "2026-12-31",
       "start": null,
@@ -3016,7 +3016,7 @@
       "source": "https://www.taylormorrison.com/make-moves/charlotte",
       "sourceName": "Taylor Morrison",
       "detail": "Taylor Morrison's current Charlotte promotion advertises a Conventional 7/6 ARM with a temporary payment buydown: 3.25% in year one and a 4.25% note rate for years two through seven, with a 5.49% APR. The legal illustration assumes a $500,000 purchase price, $400,000 loan, 20% down and a 780 median credit score. After 84 months the rate may adjust every six months using the 30-day average SOFR index plus a 2.75% margin, with a 9.25% lifetime maximum. Seller may contribute up to $7,000 toward the temporary buydown, discount points, eligible HOA dues, closing costs or prepaids. Eligible owner-occupied quick move-in contracts must be entered November 23 through December 15, 2026 and close by January 15, 2027. Taylor Morrison Home Funding and the seller-selected closing agent are required; no general stacking is allowed unless expressly documented.",
-      "checked": "2026-11-26",
+      "checked": "2026-12-01",
       "published": null,
       "start": "2026-11-23",
       "end": "2026-12-15",
@@ -3053,7 +3053,7 @@
       "source": "https://www.taylormorrison.com/make-moves/charlotte",
       "sourceName": "Taylor Morrison",
       "detail": "Taylor Morrison's current Charlotte promotion advertises a 5.49% Conventional 30-year fixed rate with a 5.60% APR and an extended nine-month rate lock on select to-be-built homes. The legal illustration assumes a $500,000 purchase price, $400,000 loan, 20% down and a 780 median credit score; the minimum loan amount is $225,000. Seller may contribute up to $6,000 toward discount points, eligible HOA dues, closing costs or prepaids. Eligible owner-occupied contracts must be entered November 23 through December 15, 2026 and close by August 30, 2027. Taylor Morrison Home Funding and the seller-selected closing agent are required. The legal terms say the offer may be added only where a separate purchase-agreement incentive addendum permits it.",
-      "checked": "2026-11-26",
+      "checked": "2026-12-01",
       "published": null,
       "start": "2026-11-23",
       "end": "2026-12-15",
@@ -3089,7 +3089,7 @@
       "source": "https://www.taylormorrison.com/make-moves/charlotte",
       "sourceName": "Taylor Morrison",
       "detail": "Taylor Morrison's current Charlotte promotion identifies price reductions of up to $50,000 on select quick move-in homes. The reductions are already reflected in advertised prices and are not an additional cash credit. Cash and financed buyers may qualify with any lender; active contracts written before November 23 are excluded. Eligible homes must close by December 31, 2026. The public legal text does not state a separate contract-end date or general stacking rule, so those terms remain unavailable.",
-      "checked": "2026-11-23",
+      "checked": "2026-12-01",
       "published": null,
       "start": "2026-11-23",
       "end": "2026-12-31",
@@ -3158,22 +3158,22 @@
       "kind": "official",
       "source": "https://www.taylormorrison.com/nc/charlotte/charlotte/the-coves-on-lake-wylie",
       "sourceName": "Taylor Morrison",
-      "detail": "Taylor Morrison's current Coves on Lake Wylie page offers one incentive of up to $10,500 on select to-be-built or quick-move-in homes. Buyers may choose a golf-cart voucher, eligible options, a quick-move-in price reduction, lot-premium credit or financing/closing-cost assistance; the alternatives are not additive. The non-financing voucher and Flex Cash paths are available to cash buyers and borrowers using any lender. Financing uses—including temporary buydown funds, discount points, up to one year of HOA dues, closing costs or prepaids—require Taylor Morrison Home Funding and the seller-selected closing agent. New purchase agreements must be written by November 30, 2026 and eligible homes must close by May 31, 2027. Exact amounts vary by home and buyer selections, and stacking is limited to what is expressly stated in the addendum.",
-      "checked": "2026-11-23",
+      "detail": "Taylor Morrison's current Coves on Lake Wylie headline and principal legal terms offer up to $10,500 as one alternative use: a golf-cart voucher, Flex Cash for eligible to-be-built options, quick-move-in price reduction or lot premium, or a financing/closing-cost incentive. The voucher and non-financing Flex Cash do not require Taylor Morrison Home Funding and are available with eligible conventional financing or cash; financing uses require pre-application, the affiliated lender and seller-selected closing agent. Principal legal terms state agreements through December 31, 2026 and closing by June 30, 2027. An embedded financing paragraph still contains a stale September 30 fragment, so that conflict is flagged and no rate, APR, loan type, score or down-payment assumption is inferred. One maximum allocation applies; uses are not additive and general stacking is excluded.",
+      "checked": "2026-12-01",
       "published": null,
       "start": "2026-06-26",
-      "end": "2026-11-30",
-      "close": "2027-05-31",
+      "end": "2026-12-31",
+      "close": "2027-06-30",
       "rate": null,
       "apr": null,
       "amount": 10500,
       "loan": "Financing path may fund temporary buydown, points, HOA dues, closing costs or prepaids; exact rate/APR unavailable",
       "lender": "Any lender for voucher/Flex Cash; Taylor Morrison Home Funding and seller-selected closing agent required for financing use",
       "flags": [
-        "move"
+        "conflicting date fragment"
       ],
-      "terms": "Contract by Nov. 30 · close by May 31, 2027 · one alternative use up to $10,500 · select TBB/QMI homes",
-      "access": "Current official community promotion reviewed November 23",
+      "terms": "Principal legal: contract through Dec. 31 · close by June 30, 2027 · choose one use up to $10,500 · stale September fragment remains in financing text",
+      "access": "Full current official community promotion and legal terms reviewed late December 1; date conflict flagged",
       "extraSources": [
         {
           "name": "Google Maps directions",
@@ -3193,15 +3193,15 @@
       "counties": [
         "Mecklenburg"
       ],
-      "offer": "Community update · 8 selling · 3 final opportunities · 6 coming soon · 2 sold out",
+      "offer": "Community update · 8 selling · 3 final opportunities · 6 coming soon · 2 builder-labeled sold-out pages",
       "tags": [
         "status"
       ],
       "kind": "official",
       "source": "https://www.taylormorrison.com/nc/charlotte",
       "sourceName": "Taylor Morrison",
-      "detail": "Taylor Morrison's current Charlotte market directory lists eight for-sale communities as Now Selling or New Lots Now Selling: Terraces at the Exchange, Fincastle Glen, Indian Trail Townhomes, Ridge at Sugar Creek, Senata at Research Park, The Coves on Lake Wylie Towns, River Falls and The Coves on Lake Wylie. Esplanade at Northgate, Stafford at Langtree and Tramore are Final Opportunity communities. Austin Village, Esplanade at Lake Hickory, Estates at Tramore, Patterson Grove, Ridge at Creek Park and Terraces at Waverly are Coming Soon. Estates at Sugar Creek is labeled Sold Out, and Taylor Morrison's separate Village at North Reach page also labels that community Sold Out. Exact builder-published locations for Esplanade at Northgate, Tramore and Estates at Tramore were added to the map. These status labels do not imply that every home qualifies for a separate financing promotion.",
-      "checked": "2026-11-27",
+      "detail": "Taylor Morrison's current Charlotte market directory lists eight for-sale communities as Now Selling or New Lots Now Selling, three Final Opportunity communities and six Coming Soon communities. The live directory labels Estates at Sugar Creek Sold Out; Taylor Morrison's separate Village at North Reach page also labels that community Sold Out. These status labels do not imply that every home qualifies for a separate financing promotion.",
+      "checked": "2026-12-01",
       "published": null,
       "start": null,
       "end": null,
@@ -3212,8 +3212,8 @@
       "loan": "Community-status record only",
       "lender": "Not applicable to the status record",
       "flags": [],
-      "terms": "Current Charlotte market directory · 8 selling · 3 final opportunities · 6 coming soon · 2 sold out",
-      "access": "Current official Charlotte market directory and builder-labeled sold-out community pages reviewed November 27",
+      "terms": "Current Charlotte market directory · 8 selling · 3 final opportunities · 6 coming soon · 2 builder-labeled sold-out pages",
+      "access": "Current official Charlotte market directory and builder-labeled sold-out community pages reviewed November 29",
       "extraSources": [
         {
           "name": "Google Maps directions",
@@ -3276,7 +3276,7 @@
       "source": "https://www.taylormorrison.com/make-moves/charlotte",
       "sourceName": "Taylor Morrison",
       "detail": "Taylor Morrison's current Charlotte promotion advertises a 3.875% Conventional 7/6 ARM with a 5.218% APR on select Charlotte-area quick move-in homes. The legal illustration assumes a $500,000 purchase price, $400,000 loan, 20% down and a 780 median credit score. The initial rate is fixed for 84 months, then may adjust every six months using the 30-day average SOFR index plus a 2.75% margin. Later adjustments are capped at one percentage point every six months, with a maximum lifetime rate of 8.875%. Eligible owner-occupied conventional contracts must be entered November 23 through December 15, 2026 and close by December 31. Buyers must pre-apply with Taylor Morrison Home Funding before submitting an offer and use the seller-selected closing agent. The offer may not be combined unless the purchase-agreement incentive addendum expressly allows it.",
-      "checked": "2026-11-26",
+      "checked": "2026-12-01",
       "published": null,
       "start": "2026-11-23",
       "end": "2026-12-15",
@@ -3303,7 +3303,7 @@
       "counties": [
         "Rowan"
       ],
-      "offer": "Up to $20,000 closing costs on selected inventory homes",
+      "offer": "Expired: Up to $20,000 closing costs on selected inventory homes",
       "tags": [
         "closing"
       ],
@@ -3311,7 +3311,7 @@
       "source": "https://www.smithdouglas.com/communities/charlotte-nc/salisbury/winecoff",
       "sourceName": "Smith Douglas Homes",
       "detail": "Selected Winecoff inventory homes qualify for up to $20,000 toward closing costs; other current cards show lower amounts. A contract is required by November 30, 2026. Preferred lender, partner title company and closing attorney are required; approval applies, prior contracts are excluded and the offer cannot be combined. Rate, APR, loan type, score, down payment and closing deadline are unavailable.",
-      "checked": "2026-11-26",
+      "checked": "2026-12-01",
       "published": null,
       "start": null,
       "end": "2026-11-30",
@@ -3325,7 +3325,7 @@
         "move"
       ],
       "terms": "Contract by Nov. 30 · Up to $20,000 closing costs on selected inventory homes · preferred lender/title/attorney · no prior contracts or combining",
-      "access": "Full current official community page and legal terms reviewed November 26",
+      "access": "Current official Smith Douglas community and inventory pages reviewed December 1; this advertised November 30 deadline passed and no supported extension was found",
       "extraSources": [],
       "deadlineType": "Contract deadline",
       "tag": "closing"
@@ -3346,7 +3346,7 @@
       "source": "https://www.smithdouglas.com/communities/charlotte-nc",
       "sourceName": "Smith Douglas Homes",
       "detail": "Smith Douglas Homes' current Charlotte market directory labels Rowe Crossing Grand Opening and advertises up to $9,000 in closing costs. Separate current official Newton inventory cards advertise up to $16,000 on selected Rowe Crossing quick move-ins. These are preserved as separate builder-published offers and are not added together. Neither current source publishes a matching contract deadline, closing deadline, required lender, loan type, note rate, APR, credit score, down payment or stacking rule.",
-      "checked": "2026-11-16",
+      "checked": "2026-12-01",
       "published": null,
       "start": null,
       "end": null,
@@ -3379,7 +3379,7 @@
       "counties": [
         "Mecklenburg"
       ],
-      "offer": "Half off upgrades up to $20,000",
+      "offer": "Expired: Half off upgrades up to $20,000",
       "tags": [
         "upgrade"
       ],
@@ -3387,7 +3387,7 @@
       "source": "https://www.smithdouglas.com/communities/charlotte-nc/charlotte/ember-glen",
       "sourceName": "Smith Douglas Homes",
       "detail": "Ember Glen's current official community header and current Charlotte-city directory now both advertise half off upgrades up to $20,000. The prior $15,000/$20,000 conflict is resolved in the current pages. Current eligible homes, calculation method, lender requirement, financing conditions, contract and closing deadlines and stacking rules remain unavailable; the expired October 31 legal footer is not reused.",
-      "checked": "2026-11-26",
+      "checked": "2026-12-01",
       "published": null,
       "start": null,
       "end": "2026-11-30",
@@ -3399,7 +3399,7 @@
       "lender": "Current headline does not identify a required lender",
       "flags": [],
       "terms": "Presale component · contract by Nov. 30 · half off options up to $20,000 · not additive to the separate presale card",
-      "access": "Full current official Ember Glen page and legal terms reviewed November 26",
+      "access": "Current official Smith Douglas community and inventory pages reviewed December 1; this advertised November 30 deadline passed and no supported extension was found",
       "extraSources": [
         {
           "name": "Smith Douglas Charlotte city directory",
@@ -3418,7 +3418,7 @@
       "counties": [
         "Mecklenburg"
       ],
-      "offer": "Up to $15,000 closing costs + blinds/base appliance package",
+      "offer": "Expired: Up to $15,000 closing costs + blinds/base appliance package",
       "tags": [
         "closing",
         "upgrade"
@@ -3427,7 +3427,7 @@
       "source": "https://www.smithdouglas.com/communities/charlotte-nc/charlotte/ember-glen",
       "sourceName": "Smith Douglas Homes",
       "detail": "Select Ember Glen inventory homes qualify for up to $15,000 toward closing costs plus blinds and a base refrigerator, washer and dryer. A contract is required by November 30, 2026. Preferred lender, partner title company and closing attorney are required; approval applies, prior contracts are excluded and the offer cannot be combined. Rate, APR, loan type, score, down payment and closing deadline are unavailable.",
-      "checked": "2026-11-26",
+      "checked": "2026-12-01",
       "published": null,
       "start": null,
       "end": "2026-11-30",
@@ -3441,7 +3441,7 @@
         "move"
       ],
       "terms": "Contract by Nov. 30 · Up to $15,000 closing costs + blinds/base appliance package · preferred lender/title/attorney · no prior contracts or combining",
-      "access": "Full current official community page and legal terms reviewed November 26",
+      "access": "Current official Smith Douglas community and inventory pages reviewed December 1; this advertised November 30 deadline passed and no supported extension was found",
       "extraSources": [],
       "deadlineType": "Contract deadline",
       "tag": "closing"
@@ -3463,7 +3463,7 @@
       "source": "https://www.smithdouglas.com/communities/charlotte-nc/charlotte/dawson-landing",
       "sourceName": "Smith Douglas Homes",
       "detail": "Dawson Landing's current official community header advertises VIP incentives plus a move-in package. The current headline does not state an amount, package contents, qualifying lender, loan type, note rate, APR, score, down payment, contract deadline, closing deadline or stacking. The page's detailed $14,000 package terms ended October 31, so they are not presented as the current headline's terms.",
-      "checked": "2026-11-16",
+      "checked": "2026-12-01",
       "published": null,
       "start": null,
       "end": null,
@@ -3499,7 +3499,7 @@
       "source": "https://www.smithdouglas.com/homes/charlotte-nc/charlotte/paw-creek/5418-starfall-way",
       "sourceName": "Smith Douglas Homes",
       "detail": "Smith Douglas Homes' current official listing for 5418 Starfall Way, Lot 3 at Paw Creek advertises up to $16,000 in closing costs plus a move-in package. The home is shown as available February 2027. The page promotes Ridgeland Mortgage for qualification and says preferred-lender customers may receive closing-cost assistance, but the offer headline does not publish a promotional note rate, APR, minimum score, down payment, contract deadline, closing deadline, package contents, allocation rules or stacking terms. Those fields remain unavailable.",
-      "checked": "2026-11-26",
+      "checked": "2026-12-01",
       "published": null,
       "start": null,
       "end": null,
@@ -3524,7 +3524,7 @@
       "counties": [
         "Catawba"
       ],
-      "offer": "Up to $16,000 closing costs on selected inventory homes",
+      "offer": "Expired: Up to $16,000 closing costs on selected inventory homes",
       "tags": [
         "closing"
       ],
@@ -3532,7 +3532,7 @@
       "source": "https://www.smithdouglas.com/homes/charlotte-nc/newton",
       "sourceName": "Smith Douglas Homes",
       "detail": "Selected Rowe Crossing inventory homes qualify for up to $16,000 toward closing costs. A contract is required by November 30, 2026. Preferred lender, partner title company and closing attorney are required; approval applies, prior contracts are excluded and the offer cannot be combined. Rate, APR, loan type, score, down payment and closing deadline are unavailable.",
-      "checked": "2026-11-26",
+      "checked": "2026-12-01",
       "published": null,
       "start": null,
       "end": "2026-11-30",
@@ -3546,7 +3546,7 @@
         "move"
       ],
       "terms": "Contract by Nov. 30 · Up to $16,000 closing costs on selected inventory homes · preferred lender/title/attorney · no prior contracts or combining",
-      "access": "Full current official community page and legal terms reviewed November 26",
+      "access": "Current official Smith Douglas community and inventory pages reviewed December 1; this advertised November 30 deadline passed and no supported extension was found",
       "extraSources": [],
       "deadlineType": "Contract deadline",
       "tag": "closing"
@@ -3559,7 +3559,7 @@
       "counties": [
         "Union"
       ],
-      "offer": "Up to $21,000 closing costs on selected inventory homes",
+      "offer": "Expired: Up to $21,000 closing costs on selected inventory homes",
       "tags": [
         "closing"
       ],
@@ -3567,7 +3567,7 @@
       "source": "https://www.smithdouglas.com/communities/charlotte-nc/monroe/cedar-meadows",
       "sourceName": "Smith Douglas Homes",
       "detail": "Selected Cedar Meadows inventory homes qualify for up to $21,000 toward closing costs. A contract is required by November 30, 2026. Preferred lender, partner title company and closing attorney are required; approval applies, prior contracts are excluded and the offer cannot be combined. Rate, APR, loan type, score, down payment and closing deadline are unavailable.",
-      "checked": "2026-11-26",
+      "checked": "2026-12-01",
       "published": null,
       "start": null,
       "end": "2026-11-30",
@@ -3581,7 +3581,7 @@
         "move"
       ],
       "terms": "Contract by Nov. 30 · Up to $21,000 closing costs on selected inventory homes · preferred lender/title/attorney · no prior contracts or combining",
-      "access": "Full current official community page and legal terms reviewed November 26",
+      "access": "Current official Smith Douglas community and inventory pages reviewed December 1; this advertised November 30 deadline passed and no supported extension was found",
       "extraSources": [],
       "deadlineType": "Contract deadline",
       "tag": "closing"
@@ -3603,7 +3603,7 @@
       "source": "https://www.tripointehomes.com/promotion/nc/charlotte/the-value-of-now-sales-event-charlotte-special-rate",
       "sourceName": "Tri Pointe Homes",
       "detail": "Tri Pointe's current official Charlotte promotion offers a 3.990% first-year rate with a 5.554% APR through a 1/0 temporary buydown on a 30-year Conventional fixed loan. The underlying note rate is 4.990% for the full term; the first-year payment is subsidized by one percentage point. The illustration uses a $459,990 price, $367,992 loan, 20% down, owner occupancy, 780 score and $21,482 in builder-paid points and fees. Buyers must purchase an eligible list-price home between October 28 and December 31, finance through Tri Pointe Connect and use the incentive at closing. Existing contracts, cash redemption and stacking are excluded; unused amounts are forfeited.",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "published": null,
       "start": "2026-10-28",
       "end": "2026-12-31",
@@ -3647,7 +3647,7 @@
       "source": "https://www.tripointehomes.com/promotion/nc/charlotte/the-value-of-now-sales-event-Millstone",
       "sourceName": "Tri Pointe Homes",
       "detail": "Tri Pointe's current official Millstone promotion offers up to $40,000 in closing credit on eligible list-price move-in-ready or ready-to-build homesites. Buyers may allocate the capped credit among a special mortgage rate, price reduction, specified non-recurring closing costs and eligible design-studio selections. Contracts must be written October 1 through December 30, 2026, while supplies last, and financing must use Tri Pointe Connect. Existing contracts are excluded. The credit excludes taxes, insurance, mortgage installments and other prepaids; unused amounts are forfeited. A note rate, APR, score, down payment and closing deadline are not published.",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "published": null,
       "start": "2026-10-01",
       "end": "2026-12-30",
@@ -3679,7 +3679,7 @@
       "counties": [],
       "kind": "official",
       "sourceName": "Tri Pointe Homes",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "published": null,
       "close": "2026-12-30",
       "lender": "Tri Pointe Connect required",
@@ -3690,7 +3690,7 @@
       "deadlineType": "Contract deadline",
       "id": "tripointe-fha-4000-321-nov30",
       "c": "Camryn at Southbridge · Context at Oakhurst · Seven Oaks · Amplitude · Grahym at Southbridge",
-      "offer": "4.000% first year · 7.631% APR · FHA 3/2/1 temporary buydown",
+      "offer": "Expired: 4.000% first year · 7.631% APR · FHA 3/2/1 temporary buydown",
       "tags": [
         "rate"
       ],
@@ -3703,7 +3703,7 @@
       "amount": null,
       "loan": "FHA 30-year fixed with 3/2/1 temporary buydown · 7.000% note rate · 3.5% down and 680 score illustrated",
       "terms": "Contract by Nov. 30 · close by Dec. 30 · owner-occupied illustration · eligible homesites · no existing contracts or stacking",
-      "access": "Current official Camryn, Seven Oaks, Amplitude and Grahym rate disclosures plus Charlotte directory reviewed November 18",
+      "access": "Full current official Tri Pointe offer page reviewed December 1; legal terms still state contract before November 30 and no extension was published",
       "tag": "rate"
     },
     {
@@ -3712,7 +3712,7 @@
       "counties": [],
       "kind": "official",
       "sourceName": "Tri Pointe Homes",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "published": null,
       "close": "2026-12-30",
       "lender": "Tri Pointe Connect required",
@@ -3729,7 +3729,7 @@
       "deadlineType": "Contract deadline",
       "id": "tripointe-conventional-4490-321-nov30",
       "c": "Ascend · Ross Farms",
-      "offer": "4.490% first year · 8.127%–8.134% APR · Conventional 3/2/1 temporary buydown",
+      "offer": "Expired: 4.490% first year · 8.127%–8.134% APR · Conventional 3/2/1 temporary buydown",
       "tags": [
         "rate"
       ],
@@ -3742,7 +3742,7 @@
       "amount": null,
       "loan": "Conventional 30-year fixed with 3/2/1 temporary buydown · 7.490% note rate · 10% down and 740 score illustrated at Ross Farms",
       "terms": "Contract by Nov. 30 · close by Dec. 30 · eligible homes · no existing contracts or stacking",
-      "access": "Current official Ascend and Ross Farms rate disclosures reviewed November 18",
+      "access": "Full current official Tri Pointe offer page reviewed December 1; legal terms still state contract before November 30 and no extension was published",
       "tag": "rate"
     },
     {
@@ -3751,7 +3751,7 @@
       "counties": [],
       "kind": "official",
       "sourceName": "Tri Pointe Homes",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "published": null,
       "close": null,
       "lender": "Tri Pointe Connect required",
@@ -3793,7 +3793,7 @@
       "counties": [],
       "kind": "official",
       "sourceName": "Tri Pointe Homes",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "published": null,
       "close": null,
       "lender": "Tri Pointe Connect required",
@@ -3835,7 +3835,7 @@
       "counties": [],
       "kind": "official",
       "sourceName": "Tri Pointe Homes",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "published": null,
       "close": null,
       "lender": "Tri Pointe Connect required",
@@ -3877,7 +3877,7 @@
       "counties": [],
       "kind": "official",
       "sourceName": "Tri Pointe Homes",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "published": null,
       "close": null,
       "lender": "Tri Pointe Connect required",
@@ -3919,7 +3919,7 @@
       "counties": [],
       "kind": "official",
       "sourceName": "Tri Pointe Homes",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "published": null,
       "close": null,
       "lender": "Tri Pointe Connect required",
@@ -3961,7 +3961,7 @@
       "counties": [],
       "kind": "official",
       "sourceName": "Tri Pointe Homes",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "published": null,
       "close": null,
       "lender": "Tri Pointe Connect required",
@@ -4011,7 +4011,7 @@
       "source": "https://www.truehomes.com/new-construction-homes/nc/charlotte",
       "sourceName": "True Homes",
       "detail": "True Homes' current official Charlotte pages label Duke's Ridge, Village at Reedy Creek Townhomes, Hoover Townes and Clark Village Townhomes as Now Selling and publish exact Charlotte addresses. The current financing page describes More Life Mortgage, Conventional, FHA, VA, USDA and down-payment-assistance products, adjustable-rate options, rate locks and float-down features, but does not publish a current promotional rate, APR, dollar credit or deadline. Broader live-lot and sold-out counts remain unavailable rather than inferred.",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "published": null,
       "start": null,
       "end": null,
@@ -4160,7 +4160,7 @@
         "Mecklenburg"
       ],
       "kind": "official",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "published": null,
       "start": null,
       "close": null,
@@ -4204,7 +4204,7 @@
         "Mecklenburg"
       ],
       "kind": "official",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "published": null,
       "start": null,
       "close": null,
@@ -4248,7 +4248,7 @@
         "York"
       ],
       "kind": "official",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "published": null,
       "start": null,
       "close": null,
@@ -4292,7 +4292,7 @@
         "Union"
       ],
       "kind": "official",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "published": null,
       "start": null,
       "close": null,
@@ -4334,7 +4334,7 @@
       "city": "Charlotte metro · NC & SC",
       "counties": [],
       "kind": "official",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "published": null,
       "start": null,
       "close": null,
@@ -4346,21 +4346,21 @@
       "id": "tripointe-charlotte-community-status-nov20",
       "b": "Tri Pointe Homes",
       "c": "Charlotte market communities",
-      "offer": "Community update · 15 available communities · 67 available homes",
+      "offer": "Community update · 15 available communities · 65 available homes",
       "tags": [
         "status"
       ],
       "source": "https://www.tripointehomes.com/find-your-home/nc/charlotte",
       "sourceName": "Tri Pointe Homes",
-      "detail": "Tri Pointe's current official Charlotte market directory reports 15 available communities, 67 available homes and 37 ready-to-build floorplans. The directory labels current communities such as Amplitude, Ellis Townes and Grahym at Southbridge as Now Selling and Southmont as Coming Soon. It does not publish a complete sold-out-community history, so no sold-out status is inferred from absence.",
+      "detail": "Tri Pointe's current official Charlotte market directory reports 15 available communities, 65 available homes and 37 ready-to-build floorplans. The directory labels current communities such as Amplitude, Ellis Townes and Grahym at Southbridge as Now Selling and Southmont as Coming Soon. It does not publish a complete sold-out-community history, so no sold-out status is inferred from absence.",
       "end": null,
       "rate": null,
       "apr": null,
       "amount": null,
       "loan": "Community-status record only",
       "lender": "Not applicable",
-      "terms": "15 available communities · 67 available homes · 37 ready-to-build floorplans",
-      "access": "Current official Charlotte market directory reviewed November 27",
+      "terms": "15 available communities · 65 available homes · 37 ready-to-build floorplans",
+      "access": "Current official Charlotte market directory reviewed November 30",
       "tag": "status"
     },
     {
@@ -4372,7 +4372,7 @@
         "York"
       ],
       "kind": "official",
-      "checked": "2026-11-21",
+      "checked": "2026-12-01",
       "published": null,
       "start": null,
       "close": null,
@@ -4408,7 +4408,7 @@
         "Mecklenburg"
       ],
       "kind": "official",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "published": null,
       "start": "2026-11-13",
       "close": null,
@@ -4443,7 +4443,7 @@
         "Mecklenburg"
       ],
       "kind": "official",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "published": null,
       "start": null,
       "close": null,
@@ -4523,15 +4523,15 @@
       "c": "Charlotte market communities",
       "city": "Charlotte metro · NC & SC",
       "counties": [],
-      "offer": "Community update · 116 move-in-ready and quick-move-in homes",
+      "offer": "Community update · 103 move-in-ready and quick-move-in homes",
       "tags": [
         "status"
       ],
       "kind": "official",
       "source": "https://www.lennar.com/new-homes/north-carolina/charlotte",
       "sourceName": "Lennar",
-      "detail": "Lennar's current official Charlotte market page reports 116 move-in-ready and quick-move-in homes. The prior 153-home snapshot is no longer published. A current total community count was not reproduced in the reviewed page, so it is unavailable rather than carried forward. These are builder-directory inventory snapshots, not sales totals.",
-      "checked": "2026-11-26",
+      "detail": "Lennar's current official Charlotte market page reports 103 move-in-ready and quick-move-in homes. Current total available-home and community counts are not consistently rendered in the public page text, so they remain unavailable rather than inferred. This is a builder-directory inventory snapshot, not a sales total.",
+      "checked": "2026-12-01",
       "published": null,
       "start": null,
       "end": null,
@@ -4542,8 +4542,8 @@
       "loan": "Community-status record only",
       "lender": "Not applicable",
       "flags": [],
-      "terms": "116 move-in-ready and quick-move-in homes · current total community count unavailable",
-      "access": "Current official Charlotte market page reviewed November 26",
+      "terms": "103 move-in-ready and quick-move-in homes · current total community count unavailable",
+      "access": "Current official Charlotte market page reviewed late December 1",
       "extraSources": [],
       "deadlineType": "Status checked",
       "tag": "status"
@@ -4589,7 +4589,7 @@
         "Union",
         "York"
       ],
-      "offer": "4.75% FHA 5/1 ARM · 6.43% APR",
+      "offer": "Expired: 4.75% FHA 5/1 ARM · 6.43% APR",
       "tags": [
         "rate"
       ],
@@ -4597,7 +4597,7 @@
       "source": "https://mattamyhomes.com/north-carolina/charlotte/promos/black-friday",
       "sourceName": "Mattamy Homes",
       "detail": "Mattamy Homes' Black Friday promotion advertises a 4.75% starting rate and 6.43% APR on a 30-year FHA 5/1 ARM for select Charlotte quick move-in homes. The illustration uses a $472,000 purchase price, $463,450 loan, 3.5% down, a 640 median credit score, owner occupancy and upfront FHA mortgage insurance. The initial rate applies for 60 months, then may adjust annually using the 30-Day Average Treasury Rate index plus a 2.00% margin, with 1% first and annual caps and a 5% lifetime cap to 9.75%. Contracts must be entered November 23–29, 2026 and the eligible home must close by November 29. Buyers must pre-apply before submitting an offer, finance through Mattamy Home Funding and use the seller-selected closing agent. Rewrites, transfers and prior canceled contracts are excluded; no stacking is allowed except where expressly written in the purchase addendum.",
-      "checked": "2026-11-27",
+      "checked": "2026-11-30",
       "published": null,
       "start": "2026-11-23",
       "end": "2026-11-29",
@@ -4611,7 +4611,7 @@
         "move"
       ],
       "terms": "Contract Nov. 23–29 · close by Nov. 29 · select QMI homes · 640 score and 3.5% down illustration · pre-apply before offer",
-      "access": "Current official promotion and legal terms reviewed November 25",
+      "access": "Current official Mattamy promotion page reviewed November 30; advertised financing window ended November 29",
       "extraSources": [],
       "deadlineType": "Contract deadline",
       "tag": "rate"
@@ -4626,7 +4626,7 @@
         "Union",
         "York"
       ],
-      "offer": "All closing costs covered, legally capped at 4% of purchase price · up to $1,176 HOA dues",
+      "offer": "Expired: All closing costs covered, legally capped at 4% of purchase price · up to $1,176 HOA dues",
       "tags": [
         "closing",
         "rate"
@@ -4635,7 +4635,7 @@
       "source": "https://mattamyhomes.com/north-carolina/charlotte/promos/black-friday",
       "sourceName": "Mattamy Homes",
       "detail": "Mattamy's Black Friday headline says all closing costs are covered, including lender, title, government, appraisal and credit-report fees. The controlling legal terms cap the seller contribution at 4% of total purchase price and permit it to fund those costs, prepaids, discount points, a temporary buydown and up to one year of HOA dues capped at $1,176. Contracts must be entered November 23–29, 2026 and the home must close by November 29. Buyers must pre-apply before submitting an offer, finance through Mattamy Home Funding and use the seller-selected closing agent. Maximum contribution and underwriting limits apply; rewrites, transfers, prior canceled contracts and general stacking are excluded.",
-      "checked": "2026-11-27",
+      "checked": "2026-11-30",
       "published": null,
       "start": "2026-11-23",
       "end": "2026-11-29",
@@ -4649,7 +4649,7 @@
         "move"
       ],
       "terms": "Contract Nov. 23–29 · close by Nov. 29 · headline says all closing costs, legally capped at 4% · HOA dues capped at $1,176",
-      "access": "Current official promotion and legal terms reviewed November 25",
+      "access": "Current official Mattamy promotion page reviewed November 30; advertised closing-cost window ended November 29",
       "extraSources": [],
       "deadlineType": "Contract deadline",
       "tag": "closing"
@@ -4664,7 +4664,7 @@
         "Union",
         "York"
       ],
-      "offer": "Washer + dryer + refrigerator package · $3,796 estimated retail value",
+      "offer": "Expired: Washer + dryer + refrigerator package · $3,796 estimated retail value",
       "tags": [
         "upgrade"
       ],
@@ -4672,7 +4672,7 @@
       "source": "https://mattamyhomes.com/north-carolina/charlotte/promos/black-friday",
       "sourceName": "Mattamy Homes",
       "detail": "Mattamy's separate Black Friday appliance incentive provides a refrigerator, washer and dryer package with an estimated retail value of $3,796 on eligible new Charlotte quick move-in contracts entered November 23–30, 2026 that close by December 31. The appliance incentive is distinct from the financing offer, is available to cash or financed buyers and does not require Mattamy Home Funding. Published appliance models may be substituted, and the package cannot be exchanged for cash or other options. Rewrites, transfers and prior canceled contracts are excluded.",
-      "checked": "2026-11-27",
+      "checked": "2026-12-01",
       "published": null,
       "start": "2026-11-23",
       "end": "2026-11-30",
@@ -4686,7 +4686,7 @@
         "move"
       ],
       "terms": "Contract Nov. 23–30 · close by Dec. 31 · select QMI homes · specified appliances · no cash substitution",
-      "access": "Current official promotion and legal terms reviewed November 25",
+      "access": "Current official Mattamy Charlotte promotion pages reviewed December 1; the appliance-package contract window ended November 30 and no replacement was published",
       "extraSources": [],
       "deadlineType": "Contract deadline",
       "tag": "upgrade"
@@ -4694,7 +4694,7 @@
     {
       "id": "eastwood-charlotte-appliance-package-11-current",
       "b": "Eastwood Homes",
-      "c": "9 Charlotte-area communities",
+      "c": "The Fairways at Springlake",
       "city": "Charlotte metro · NC & SC",
       "counties": [],
       "offer": "Refrigerator + washer/dryer package",
@@ -4704,8 +4704,8 @@
       "kind": "official",
       "source": "https://www.eastwoodhomes.com/special-offers",
       "sourceName": "Eastwood Homes",
-      "detail": "Eastwood's current official Specials page advertises a side-by-side refrigerator, washer and dryer without blinds on select homes in nine Charlotte-area communities: Waterford Commons, Bryton Crossing Townhomes, The Fairways at Springlake, Rone Creek, Enclave at Riverdale, Carrington, The Greens at Springlake, Chasewood and Rock Creek. Both Laurelbrook communities are no longer listed in this panel. Dollar value, lender, loan conditions, deadlines and stacking remain unavailable.",
-      "checked": "2026-11-27",
+      "detail": "Eastwood's current official Specials page advertises a side-by-side refrigerator, washer and dryer without blinds on select homes at The Fairways at Springlake. Dollar value, lender, loan conditions, deadlines and stacking remain unavailable.",
+      "checked": "2026-12-01",
       "published": null,
       "start": null,
       "end": null,
@@ -4718,8 +4718,8 @@
       "flags": [
         "move"
       ],
-      "terms": "Select homes at 9 communities · refrigerator, washer and dryer · no blinds · value and deadlines unavailable",
-      "access": "Full current official Specials page reviewed November 26",
+      "terms": "Select homes at The Fairways at Springlake · refrigerator, washer and dryer · no blinds · value and deadlines unavailable",
+      "access": "Full current official Specials page reviewed November 30",
       "extraSources": [],
       "deadlineType": "Offer deadline",
       "tag": "upgrade"
@@ -4730,7 +4730,7 @@
       "c": "Black Friday Sales Event · select greater-Charlotte homes",
       "city": "Charlotte metro · NC & SC",
       "counties": [],
-      "offer": "4.375% FHA 5/1 ARM · 7.454% APR + up to $7,500 closing costs",
+      "offer": "Expired: 4.375% FHA 5/1 ARM · 7.454% APR + up to $7,500 closing costs",
       "tags": [
         "rate",
         "closing"
@@ -4739,7 +4739,7 @@
       "source": "https://www.lennar.com/new-homes/north-carolina/charlotte/promo/gallen_blackfriday26",
       "sourceName": "Lennar",
       "detail": "Lennar's current official Charlotte Black Friday page advertises a 4.375% FHA 5/1 adjustable-rate mortgage with a 7.454% APR plus up to $7,500 toward closing costs on select greater-Charlotte homes. The initial rate is fixed for five years and may adjust annually beginning in year six. Buyers must sign and deliver a purchase agreement from November 23 through November 29, 2026, close by January 25, 2027, and finance through Lennar Mortgage. The retrieved current page does not publish the full loan term, index, margin, adjustment caps, down-payment requirement, minimum score, owner-occupancy requirement, credit-specific eligibility or stacking rule; those fields remain unavailable rather than inferred.",
-      "checked": "2026-11-26",
+      "checked": "2026-11-30",
       "published": null,
       "start": "2026-11-23",
       "end": "2026-11-29",
@@ -4753,7 +4753,7 @@
         "move"
       ],
       "terms": "Contract Nov. 23–29 · close by Jan. 25, 2027 · select homes · credit-specific terms and stacking unavailable",
-      "access": "Current official Charlotte promotion page reviewed November 26",
+      "access": "Current official Lennar promotion page reviewed November 30; advertised contract window ended November 29 and no replacement was published",
       "extraSources": [
         {
           "name": "Lennar Charlotte market",
@@ -4779,7 +4779,7 @@
       "source": "https://www.eastwoodhomes.com/special-offers",
       "sourceName": "Eastwood Homes",
       "detail": "Eastwood's current Specials page advertises up to $1,000 Flex Cash at Blythe Mill Townhomes. The panel permits use toward allowable closing costs, an interest-rate buydown or HOA dues. It does not publish eligible homes, lender, loan type, rate, APR, score, down payment, contract or closing dates, or stacking rules.",
-      "checked": "2026-11-27",
+      "checked": "2026-11-30",
       "published": null,
       "start": null,
       "end": null,
@@ -4811,7 +4811,7 @@
       "source": "https://www.eastwoodhomes.com/special-offers",
       "sourceName": "Eastwood Homes",
       "detail": "Eastwood's current Specials page advertises up to $5,000 Flex Cash at Norman Creek Townhomes, The Meadows at Laurelbrook and The Enclave at Laurelbrook. The panel permits use toward allowable closing costs, an interest-rate buydown or HOA dues. It does not publish eligible homes, lender, loan type, rate, APR, score, down payment, contract or closing dates, or stacking rules.",
-      "checked": "2026-11-27",
+      "checked": "2026-11-30",
       "published": null,
       "start": null,
       "end": null,
@@ -4842,7 +4842,7 @@
       "source": "https://www.eastwoodhomes.com/special-offers",
       "sourceName": "Eastwood Homes",
       "detail": "Eastwood's current Specials page advertises a backyard aluminum fence with one gate on select ready homes at Carrington. The panel does not publish a dollar value, exact eligible homes, contract or closing deadline, lender condition or stacking rule.",
-      "checked": "2026-11-27",
+      "checked": "2026-11-30",
       "published": null,
       "start": null,
       "end": null,
@@ -4865,7 +4865,7 @@
       "c": "Ember Glen",
       "city": "Charlotte, NC",
       "counties": [],
-      "offer": "Up to $8,000 closing costs + blinds/base appliances + half-off options up to $20,000",
+      "offer": "Expired: Up to $8,000 closing costs + blinds/base appliances + half-off options up to $20,000",
       "tags": [
         "closing",
         "upgrade"
@@ -4874,7 +4874,7 @@
       "source": "https://www.smithdouglas.com/communities/charlotte-nc/charlotte/ember-glen",
       "sourceName": "Smith Douglas Homes",
       "detail": "Smith Douglas' current official Ember Glen legal terms advertise up to $8,000 closing costs + blinds/base appliances + half-off options up to $20,000 for presale buyers. A contract is required by November 30, 2026. Preferred lender, partner title company and closing attorney are required; approval applies, prior contracts are excluded and the offer cannot be combined. Rate, APR, loan type, score, down payment and closing deadline are unavailable.",
-      "checked": "2026-11-26",
+      "checked": "2026-12-01",
       "published": null,
       "start": null,
       "end": "2026-11-30",
@@ -4886,7 +4886,7 @@
       "lender": "Preferred lender, partner title company and closing attorney required",
       "flags": [],
       "terms": "Contract by Nov. 30 · Up to $8,000 closing costs + blinds/base appliances + half-off options up to $20,000 · preferred lender/title/attorney · no prior contracts or combining",
-      "access": "Full current official community page and legal terms reviewed November 26",
+      "access": "Current official Smith Douglas community and inventory pages reviewed December 1; this advertised November 30 deadline passed and no supported extension was found",
       "extraSources": [],
       "deadlineType": "Contract deadline",
       "tag": "closing"
@@ -4897,7 +4897,7 @@
       "c": "Winecoff",
       "city": "Salisbury, NC",
       "counties": [],
-      "offer": "Up to $9,000 closing costs + half-off options up to $30,000",
+      "offer": "Expired: Up to $9,000 closing costs + half-off options up to $30,000",
       "tags": [
         "closing",
         "upgrade"
@@ -4906,7 +4906,7 @@
       "source": "https://www.smithdouglas.com/communities/charlotte-nc/salisbury/winecoff",
       "sourceName": "Smith Douglas Homes",
       "detail": "Smith Douglas' current official Winecoff legal terms advertise up to $9,000 closing costs + half-off options up to $30,000 for presale buyers. A contract is required by November 30, 2026. Preferred lender, partner title company and closing attorney are required; approval applies, prior contracts are excluded and the offer cannot be combined. Rate, APR, loan type, score, down payment and closing deadline are unavailable.",
-      "checked": "2026-11-26",
+      "checked": "2026-12-01",
       "published": null,
       "start": null,
       "end": "2026-11-30",
@@ -4918,7 +4918,7 @@
       "lender": "Preferred lender, partner title company and closing attorney required",
       "flags": [],
       "terms": "Contract by Nov. 30 · Up to $9,000 closing costs + half-off options up to $30,000 · preferred lender/title/attorney · no prior contracts or combining",
-      "access": "Full current official community page and legal terms reviewed November 26",
+      "access": "Current official Smith Douglas community and inventory pages reviewed December 1; this advertised November 30 deadline passed and no supported extension was found",
       "extraSources": [],
       "deadlineType": "Contract deadline",
       "tag": "closing"
@@ -4929,7 +4929,7 @@
       "c": "Rowe Crossing",
       "city": "Newton, NC",
       "counties": [],
-      "offer": "Up to $9,000 closing costs + half-off options up to $20,000",
+      "offer": "Expired: Up to $9,000 closing costs + half-off options up to $20,000",
       "tags": [
         "closing",
         "upgrade"
@@ -4938,7 +4938,7 @@
       "source": "https://www.smithdouglas.com/communities/charlotte-nc/newton/rowe-crossing",
       "sourceName": "Smith Douglas Homes",
       "detail": "Smith Douglas' current official Rowe Crossing legal terms advertise up to $9,000 closing costs + half-off options up to $20,000 for presale buyers. A contract is required by November 30, 2026. Preferred lender, partner title company and closing attorney are required; approval applies, prior contracts are excluded and the offer cannot be combined. Rate, APR, loan type, score, down payment and closing deadline are unavailable.",
-      "checked": "2026-11-26",
+      "checked": "2026-12-01",
       "published": null,
       "start": null,
       "end": "2026-11-30",
@@ -4950,7 +4950,7 @@
       "lender": "Preferred lender, partner title company and closing attorney required",
       "flags": [],
       "terms": "Contract by Nov. 30 · Up to $9,000 closing costs + half-off options up to $20,000 · preferred lender/title/attorney · no prior contracts or combining",
-      "access": "Full current official community page and legal terms reviewed November 26",
+      "access": "Current official Smith Douglas community and inventory pages reviewed December 1; this advertised November 30 deadline passed and no supported extension was found",
       "extraSources": [],
       "deadlineType": "Contract deadline",
       "tag": "closing"
@@ -4961,7 +4961,7 @@
       "c": "Cedar Meadows",
       "city": "Monroe, NC",
       "counties": [],
-      "offer": "Up to $12,000 closing costs + half-off options up to $30,000",
+      "offer": "Expired: Up to $12,000 closing costs + half-off options up to $30,000",
       "tags": [
         "closing",
         "upgrade"
@@ -4970,7 +4970,7 @@
       "source": "https://www.smithdouglas.com/communities/charlotte-nc/monroe/cedar-meadows",
       "sourceName": "Smith Douglas Homes",
       "detail": "Smith Douglas' current official Cedar Meadows legal terms advertise up to $12,000 closing costs + half-off options up to $30,000 for presale buyers. A contract is required by November 30, 2026. Preferred lender, partner title company and closing attorney are required; approval applies, prior contracts are excluded and the offer cannot be combined. Rate, APR, loan type, score, down payment and closing deadline are unavailable.",
-      "checked": "2026-11-26",
+      "checked": "2026-12-01",
       "published": null,
       "start": null,
       "end": "2026-11-30",
@@ -4982,7 +4982,7 @@
       "lender": "Preferred lender, partner title company and closing attorney required",
       "flags": [],
       "terms": "Contract by Nov. 30 · Up to $12,000 closing costs + half-off options up to $30,000 · preferred lender/title/attorney · no prior contracts or combining",
-      "access": "Full current official community page and legal terms reviewed November 26",
+      "access": "Current official Smith Douglas community and inventory pages reviewed December 1; this advertised November 30 deadline passed and no supported extension was found",
       "extraSources": [],
       "deadlineType": "Contract deadline",
       "tag": "closing"
@@ -4993,7 +4993,7 @@
       "c": "Catawba Trace",
       "city": "Catawba, NC",
       "counties": [],
-      "offer": "Up to $9,000 closing costs + half-off options up to $22,000",
+      "offer": "Expired: Up to $9,000 closing costs + half-off options up to $22,000",
       "tags": [
         "closing",
         "upgrade"
@@ -5002,7 +5002,7 @@
       "source": "https://www.smithdouglas.com/communities/charlotte-nc/catawba/catawba-trace",
       "sourceName": "Smith Douglas Homes",
       "detail": "Smith Douglas' current official Catawba Trace legal terms advertise up to $9,000 closing costs + half-off options up to $22,000 for presale buyers. A contract is required by November 30, 2026. Preferred lender, partner title company and closing attorney are required; approval applies, prior contracts are excluded and the offer cannot be combined. Rate, APR, loan type, score, down payment and closing deadline are unavailable.",
-      "checked": "2026-11-26",
+      "checked": "2026-12-01",
       "published": null,
       "start": null,
       "end": "2026-11-30",
@@ -5014,7 +5014,7 @@
       "lender": "Preferred lender, partner title company and closing attorney required",
       "flags": [],
       "terms": "Contract by Nov. 30 · Up to $9,000 closing costs + half-off options up to $22,000 · preferred lender/title/attorney · no prior contracts or combining",
-      "access": "Full current official community page and legal terms reviewed November 26",
+      "access": "Current official Smith Douglas community and inventory pages reviewed December 1; this advertised November 30 deadline passed and no supported extension was found",
       "extraSources": [],
       "deadlineType": "Contract deadline",
       "tag": "closing"
@@ -5025,7 +5025,7 @@
       "c": "Catawba Trace · select inventory homes",
       "city": "Catawba, NC",
       "counties": [],
-      "offer": "Up to $16,000 closing costs on selected inventory homes",
+      "offer": "Expired: Up to $16,000 closing costs on selected inventory homes",
       "tags": [
         "closing"
       ],
@@ -5033,7 +5033,7 @@
       "source": "https://www.smithdouglas.com/communities/charlotte-nc/catawba/catawba-trace",
       "sourceName": "Smith Douglas Homes",
       "detail": "Selected Catawba Trace inventory homes qualify for up to $16,000 toward closing costs. A contract is required by November 30, 2026. Preferred lender, partner title company and closing attorney are required; approval applies, prior contracts are excluded and the offer cannot be combined. Rate, APR, loan type, score, down payment and closing deadline are unavailable.",
-      "checked": "2026-11-26",
+      "checked": "2026-12-01",
       "published": null,
       "start": null,
       "end": "2026-11-30",
@@ -5045,7 +5045,102 @@
       "lender": "Preferred lender, partner title company and closing attorney required",
       "flags": [],
       "terms": "Contract by Nov. 30 · up to $16,000 inventory closing costs · preferred lender/title/attorney · no prior contracts or combining",
-      "access": "Full current official community page and legal terms reviewed November 26",
+      "access": "Current official Smith Douglas community and inventory pages reviewed December 1; this advertised November 30 deadline passed and no supported extension was found",
+      "extraSources": [],
+      "deadlineType": "Contract deadline",
+      "tag": "closing"
+    },
+    {
+      "id": "mattamy-charlotte-community-status-dec1",
+      "b": "Mattamy Homes",
+      "c": "Charlotte market communities",
+      "city": "Charlotte metro · NC & SC",
+      "counties": [],
+      "offer": "Community update · 13 communities · 94 quick move-in homes · Townes at Wade Ardrey Final Opportunities",
+      "tags": [
+        "status"
+      ],
+      "kind": "official",
+      "source": "https://mattamyhomes.com/north-carolina/charlotte",
+      "sourceName": "Mattamy Homes",
+      "detail": "Mattamy's current official Charlotte market page reports 94 quick move-in homes across 13 communities. Townes at Wade Ardrey is labeled Final Opportunities; the other published community entries are labeled Now Selling. No community is labeled Sold Out on the current market page, so a sold-out status is not inferred from absence.",
+      "checked": "2026-12-01",
+      "published": null,
+      "start": null,
+      "end": null,
+      "close": null,
+      "rate": null,
+      "apr": null,
+      "amount": null,
+      "loan": "Community-status record only",
+      "lender": "Not applicable",
+      "flags": [],
+      "terms": "13 communities · 94 quick move-ins · one Final Opportunities community · no current Sold Out label",
+      "access": "Current official Charlotte market directory reviewed late December 1",
+      "extraSources": [],
+      "deadlineType": "Status checked",
+      "tag": "status"
+    },
+    {
+      "id": "mattamy-move-fha-arm-dec20",
+      "b": "Mattamy Homes",
+      "c": "MOVE Savings Event · select quick move-in homes",
+      "city": "Charlotte metro · NC & SC",
+      "counties": [],
+      "offer": "4.875% FHA 5/1 ARM · 6.619% APR",
+      "tags": [
+        "financing"
+      ],
+      "kind": "official",
+      "source": "https://mattamyhomes.com/north-carolina/charlotte/promos/move",
+      "sourceName": "Mattamy Homes",
+      "detail": "Mattamy's current MOVE Savings Event advertises a 4.875% starting rate and 6.619% APR on a 30-year FHA 5/1 ARM for select Charlotte quick move-in homes. The illustration uses a $472,000 purchase price, $463,450 loan, 3.5% down, a 680 median credit score, owner occupancy and upfront FHA mortgage insurance. The initial rate applies for 60 months, then may adjust annually using the 30-Day Average Treasury Rate index plus a 2.00% margin, with a 1% first-adjustment cap, 1% annual caps and a 5% lifetime cap to a 9.875% maximum. Contracts must be entered December 1–20, 2026 and eligible homes must close by January 31, 2027. Buyers must pre-apply before submitting an offer, finance through Mattamy Home Funding and use Mattamy Homes Title Insurance Agency. The rate uses a limited locked pool of funds; rewrites, transfers, prior canceled contracts and general stacking are excluded.",
+      "checked": "2026-12-01",
+      "published": null,
+      "start": "2026-12-01",
+      "end": "2026-12-20",
+      "close": "2027-01-31",
+      "rate": 4.875,
+      "apr": 6.619,
+      "amount": null,
+      "loan": "FHA 30-year 5/1 ARM · 3.5% down illustration · 680 median score · owner occupied",
+      "lender": "Mattamy Home Funding required for the promotion",
+      "flags": [],
+      "terms": "Contract Dec. 1–20 · close by Jan. 31, 2027 · select QMI · 3.5% down / 680-score illustration · pre-apply · limited funds · no general stacking",
+      "access": "Full current official MOVE promotion and legal terms reviewed late December 1",
+      "extraSources": [],
+      "deadlineType": "Contract deadline",
+      "tag": "financing"
+    },
+    {
+      "id": "mattamy-move-closing-costs-dec20",
+      "b": "Mattamy Homes",
+      "c": "MOVE Savings Event · select quick move-in homes",
+      "city": "Charlotte metro · NC & SC",
+      "counties": [],
+      "offer": "All eligible closing costs covered · public dollar cap unavailable",
+      "tags": [
+        "closing"
+      ],
+      "kind": "official",
+      "source": "https://mattamyhomes.com/north-carolina/charlotte/promos/move",
+      "sourceName": "Mattamy Homes",
+      "detail": "Mattamy's MOVE headline says all closing costs are covered, including lender, title, government, appraisal and credit-report fees. The legal terms exclude attorneys' fees other than the designated closing agent, HOA fees and assessments, and any cost prohibited by the lender or law. Up to 1% of the incentive may be applied to discount points; unused credit is forfeited. The page does not publish a dollar amount or universal contribution cap, so neither is inferred. Contracts must be entered December 1–20, 2026 and eligible homes must close by January 31, 2027. Buyers must pre-apply before submitting an offer, finance through Mattamy Home Funding and use Mattamy Homes Title Insurance Agency. Maximum seller-contribution rules apply; rewrites, transfers, prior canceled contracts and general stacking are excluded.",
+      "checked": "2026-12-01",
+      "published": null,
+      "start": "2026-12-01",
+      "end": "2026-12-20",
+      "close": "2027-01-31",
+      "rate": 4.875,
+      "apr": 6.619,
+      "amount": null,
+      "loan": "Promotion paired with the FHA 5/1 ARM; public closing-cost amount unavailable",
+      "lender": "Mattamy Home Funding and Mattamy Homes Title Insurance Agency required",
+      "flags": [
+        "amount unavailable"
+      ],
+      "terms": "Contract Dec. 1–20 · close by Jan. 31, 2027 · eligible closing costs only · public dollar cap unavailable · no HOA/assessments · unused credit forfeited",
+      "access": "Full current official MOVE promotion and legal terms reviewed late December 1",
       "extraSources": [],
       "deadlineType": "Contract deadline",
       "tag": "closing"

@@ -12,6 +12,25 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class DailyReviewTests(unittest.TestCase):
+    def test_latest_appended_review_wins_over_future_timestamp(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            for name in ('scripts', 'research', 'dist'):
+                (root / name).mkdir()
+            shutil.copy2(ROOT / 'scripts/build_daily_review.py', root / 'scripts')
+            shutil.copy2(ROOT / 'research/offers-2026-11-01.json', root / 'research')
+            reports = [
+                {'checked_at': '2099-01-01T23:59:55-05:00', 'summary': 'Prior bad timestamp', 'items': []},
+                {'checked_at': '2026-11-29T08:00:00-05:00', 'summary': 'Latest completed check', 'items': []},
+            ]
+            source = json.dumps({'reports': reports})
+            (root / 'research/reviews.json').write_text(source)
+            subprocess.run([sys.executable, str(root / 'scripts/build_daily_review.py')],
+                           check=True, capture_output=True)
+            page = (root / 'dist/daily-review.html').read_text()
+            self.assertLess(page.index('Latest completed check'), page.index('Prior bad timestamp'))
+            self.assertEqual(source, (root / 'research/reviews.json').read_text())
+
     def test_default_preserves_sources_archives_and_other_pages(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
@@ -107,13 +126,15 @@ class DailyReviewTests(unittest.TestCase):
             self.assertEqual(mattamy_expected, set(mattamy))
             for offer_id in mattamy_expected:
                 self.assertEqual(1, client_ids.count(offer_id))
-                self.assertEqual(1, index.count(f'id="offer-{offer_id}"'))
+            self.assertNotIn('id="offer-mattamy-black-friday-fha-arm-nov29"', index)
+            self.assertNotIn('id="offer-mattamy-black-friday-closing-nov29"', index)
+            self.assertNotIn('id="offer-mattamy-black-friday-appliances-nov30"', index)
             self.assertEqual('2026-11-29', mattamy['mattamy-black-friday-fha-arm-nov29']['end'])
             self.assertEqual('2026-11-29', mattamy['mattamy-black-friday-closing-nov29']['close'])
             self.assertEqual('2026-11-30', mattamy['mattamy-black-friday-appliances-nov30']['end'])
             self.assertEqual('2026-12-31', mattamy['mattamy-black-friday-appliances-nov30']['close'])
 
-            self.assertIn('Reviewed November 27, 2026', index)
+            self.assertIn('Reviewed December 1, 2026', index)
             self.assertIn("function isExpired(d,at=today()){return d.kind!=='official'||(!!d.end&&d.end<at)}", index)
 
             lennar = next(o for o in snapshot['offers'] if o['id'] == 'lennar-black-friday-nov23-nov29-rate')
@@ -123,19 +144,19 @@ class DailyReviewTests(unittest.TestCase):
             self.assertEqual(7.454, lennar['apr'])
 
             self.assertEqual(1, client_ids.count('lennar-black-friday-nov23-nov29-rate'))
-            self.assertEqual(1, index.count('id="offer-lennar-black-friday-nov23-nov29-rate"'))
+            self.assertNotIn('id="offer-lennar-black-friday-nov23-nov29-rate"', index)
 
             weekley_status = next(o for o in snapshot['offers'] if o['id'] == 'david-weekley-charlotte-city-status-nov20')
             self.assertIn('4 Now Selling', weekley_status['offer'])
             self.assertIn('3 Coming Soon', weekley_status['offer'])
 
             dr_status = next(o for o in snapshot['offers'] if o['id'] == 'drhorton-charlotte-community-status')
-            self.assertIn('44 inventory homes', dr_status['offer'])
-            self.assertIn('5 Charlotte-city inventory communities · 44 inventory homes · broader regional directory 350 homes', index)
+            self.assertIn('250 inventory homes', dr_status['offer'])
+            self.assertIn('30 inventory communities · 250 inventory homes · broader regional directory 350 homes', index)
 
             tri_status = next(o for o in snapshot['offers'] if o['id'] == 'tripointe-charlotte-community-status-nov20')
             self.assertIn('15 available communities', tri_status['offer'])
-            self.assertIn('67 available homes', tri_status['offer'])
+            self.assertIn('65 available homes', tri_status['offer'])
 
             drb_rate = next(o for o in snapshot['offers'] if o['id'] == 'drb-charlotte-fha-arm-current')
             self.assertEqual('official', drb_rate['kind'])
@@ -162,23 +183,45 @@ class DailyReviewTests(unittest.TestCase):
             self.assertEqual(1, index.count('id="offer-smith-paw-vip-pricing-current"'))
             self.assertIn('Up to $16,000 closing costs + move-in package', index)
             self.assertEqual(1, client_ids.count('eastwood-charlotte-move-in-package'))
-            self.assertEqual('7 Charlotte-area communities', next(
+            self.assertEqual('The Fairways at Springlake', next(
                 offer['c'] for offer in client_offers
-                if offer['id'] == 'eastwood-charlotte-move-in-package'
+                if offer['id'] == 'eastwood-charlotte-appliance-package-11-current'
             ))
 
             lennar_status = next(
                 offer for offer in client_offers
                 if offer['id'] == 'lennar-charlotte-community-status-nov23'
             )
-            self.assertIn('116 move-in-ready', lennar_status['offer'])
+            self.assertIn('103 move-in-ready', lennar_status['offer'])
             self.assertNotIn('153 available homes', lennar_status['offer'])
+
+            mattamy_status = next(
+                offer for offer in client_offers
+                if offer['id'] == 'mattamy-charlotte-community-status-dec1'
+            )
+            self.assertIn('94 quick move-in', mattamy_status['offer'])
+            for offer_id in {
+                'mattamy-move-fha-arm-dec20',
+                'mattamy-move-closing-costs-dec20',
+            }:
+                self.assertEqual(1, client_ids.count(offer_id))
+                self.assertEqual(1, index.count(f'id="offer-{offer_id}"'))
+
+            coves = next(
+                offer for offer in client_offers
+                if offer['id'] == 'taylor-coves-flex-cash-nov30'
+            )
+            self.assertEqual('2026-12-31', coves['end'])
+            self.assertEqual('2027-06-30', coves['close'])
+            self.assertNotIn('Expired:', coves['offer'])
+            self.assertEqual(1, index.count('id="offer-taylor-coves-flex-cash-nov30"'))
 
             drb_status = next(
                 offer for offer in client_offers
                 if offer['id'] == 'drb-charlotte-community-status-current'
             )
-            self.assertIn('Withrow Heights actively listed', drb_status['offer'])
+            self.assertIn('14 listed communities', drb_status['offer'])
+            self.assertIn('Withrow Heights active', drb_status['offer'])
             self.assertNotIn('Withrow Heights Coming Soon', drb_status['offer'])
             self.assertIn('Withrow Heights · Active listing', index)
 
@@ -186,8 +229,8 @@ class DailyReviewTests(unittest.TestCase):
                 offer for offer in client_offers
                 if offer['id'] == 'pulte-mallard-park-arm'
             )
-            self.assertIn('5.968%–6.013% APR', pulte['offer'])
-            self.assertEqual(5.968, pulte['apr'])
+            self.assertIn('5.997% APR', pulte['offer'])
+            self.assertEqual(5.997, pulte['apr'])
 
             for offer_id in {
                 'eastwood-blythe-flex1000-nov26',
@@ -201,7 +244,10 @@ class DailyReviewTests(unittest.TestCase):
                 'smith-catawba-trace-inventory',
             }:
                 self.assertEqual(1, client_ids.count(offer_id))
-                self.assertEqual(1, index.count(f'id="offer-{offer_id}"'))
+                if offer_id.startswith('smith-'):
+                    self.assertNotIn(f'id="offer-{offer_id}"', index)
+                else:
+                    self.assertEqual(1, index.count(f'id="offer-{offer_id}"'))
 
             for offer_id in {
                 'smith-ember-presale', 'smith-winecoff-presale',
@@ -222,6 +268,8 @@ class DailyReviewTests(unittest.TestCase):
             self.assertEqual(1, client_ids.count('david-weekley-charlotte-city-status-nov20'))
             self.assertEqual(1, client_ids.count('mi-home-sweet-fha'))
             self.assertEqual(1, client_ids.count('mi-home-sweet-arm'))
+            self.assertEqual(1, client_ids.count('mattamy-charlotte-community-status-dec1'))
+            self.assertEqual(1, index.count('id="offer-mattamy-charlotte-community-status-dec1"'))
 
 
 if __name__ == '__main__':
