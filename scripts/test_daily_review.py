@@ -95,8 +95,7 @@ class DailyReviewTests(unittest.TestCase):
                     index,
                     re.S,
                 )
-                self.assertIsNotNone(card)
-                self.assertIn('Contract deadline: 2026-12-01', card.group(0))
+                self.assertIsNone(card, 'Expired M/I terms must remain in client history but not current server cards')
 
             taylor_expected = {
                 'taylor-charlotte-qmi-3875-arm-dec15',
@@ -134,7 +133,7 @@ class DailyReviewTests(unittest.TestCase):
             self.assertEqual('2026-11-30', mattamy['mattamy-black-friday-appliances-nov30']['end'])
             self.assertEqual('2026-12-31', mattamy['mattamy-black-friday-appliances-nov30']['close'])
 
-            self.assertIn('Reviewed December 1, 2026', index)
+            self.assertIn('Reviewed December 2, 2026', index)
             self.assertIn("function isExpired(d,at=today()){return d.kind!=='official'||(!!d.end&&d.end<at)}", index)
 
             lennar = next(o for o in snapshot['offers'] if o['id'] == 'lennar-black-friday-nov23-nov29-rate')
@@ -192,8 +191,8 @@ class DailyReviewTests(unittest.TestCase):
                 offer for offer in client_offers
                 if offer['id'] == 'lennar-charlotte-community-status-nov23'
             )
-            self.assertIn('103 move-in-ready', lennar_status['offer'])
-            self.assertNotIn('153 available homes', lennar_status['offer'])
+            self.assertIn('153 available homes', lennar_status['offer'])
+            self.assertIn('23 communities', lennar_status['offer'])
 
             mattamy_status = next(
                 offer for offer in client_offers
@@ -229,8 +228,8 @@ class DailyReviewTests(unittest.TestCase):
                 offer for offer in client_offers
                 if offer['id'] == 'pulte-mallard-park-arm'
             )
-            self.assertIn('5.997% APR', pulte['offer'])
-            self.assertEqual(5.997, pulte['apr'])
+            self.assertIn('6.012%–6.033% APR', pulte['offer'])
+            self.assertEqual(6.012, pulte['apr'])
 
             for offer_id in {
                 'eastwood-blythe-flex1000-nov26',
