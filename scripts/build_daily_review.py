@@ -20,7 +20,9 @@ assert reports, 'At least one completed report is required'
 if sys.argv[1:] not in ([], ['--refresh-comparison']):
     raise SystemExit('Usage: build_daily_review.py [--refresh-comparison]')
 
-reports = sorted(reports, key=lambda r: r['checked_at'], reverse=True)
+# Reports are appended after completed checks. Preserve that provenance order:
+# a malformed future checked_at must not hide a subsequently completed review.
+reports = list(reversed(reports))
 e = lambda value: escape(str(value or ''), quote=True)
 
 def item_html(item):
@@ -86,7 +88,7 @@ if 'id="coverage-drh"' not in index:
     )
 index = re.sub(
     r'(<a id="coverage-drh"[^>]*>.*?<b>D\.R\. Horton</b><br><small>).*?(</small></a>)',
-    r'\g<1>30 inventory communities · 258 inventory homes; broader regional directory separately shows 350\g<2>',
+    r'\g<1>30 inventory communities · 254 inventory homes; broader regional directory separately shows 350\g<2>',
     index,
     count=1,
     flags=re.S,

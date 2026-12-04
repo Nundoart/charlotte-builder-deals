@@ -133,7 +133,7 @@ class DailyReviewTests(unittest.TestCase):
             self.assertEqual('2026-11-30', mattamy['mattamy-black-friday-appliances-nov30']['end'])
             self.assertEqual('2026-12-31', mattamy['mattamy-black-friday-appliances-nov30']['close'])
 
-            self.assertIn('Reviewed December 2, 2026', index)
+            self.assertIn('Reviewed December 3, 2026', index)
             self.assertIn("function isExpired(d,at=today()){return d.kind!=='official'||(!!d.end&&d.end<at)}", index)
 
             lennar = next(o for o in snapshot['offers'] if o['id'] == 'lennar-black-friday-nov23-nov29-rate')
@@ -146,21 +146,23 @@ class DailyReviewTests(unittest.TestCase):
             self.assertNotIn('id="offer-lennar-black-friday-nov23-nov29-rate"', index)
 
             weekley_status = next(o for o in snapshot['offers'] if o['id'] == 'david-weekley-charlotte-city-status-nov20')
-            self.assertIn('4 Now Selling', weekley_status['offer'])
+            self.assertIn('3 Now Selling', weekley_status['offer'])
             self.assertIn('3 Coming Soon', weekley_status['offer'])
+            self.assertIn('1 Final Opportunities', weekley_status['offer'])
 
             dr_status = next(o for o in snapshot['offers'] if o['id'] == 'drhorton-charlotte-community-status')
-            self.assertIn('250 inventory homes', dr_status['offer'])
-            self.assertIn('30 inventory communities · 250 inventory homes · broader regional directory 350 homes', index)
+            self.assertIn('254 inventory homes', dr_status['offer'])
+            self.assertIn('30 inventory communities · 254 inventory homes · regional directory 350 homes', index)
 
             tri_status = next(o for o in snapshot['offers'] if o['id'] == 'tripointe-charlotte-community-status-nov20')
             self.assertIn('15 available communities', tri_status['offer'])
             self.assertIn('65 available homes', tri_status['offer'])
 
             drb_rate = next(o for o in snapshot['offers'] if o['id'] == 'drb-charlotte-fha-arm-current')
-            self.assertEqual('official', drb_rate['kind'])
+            self.assertEqual('historical', drb_rate['kind'])
             self.assertEqual(4.99, drb_rate['rate'])
             self.assertEqual(6.679, drb_rate['apr'])
+            self.assertNotIn('id="offer-drb-charlotte-fha-arm-current"', index)
 
             true_credit = next(o for o in snapshot['offers'] if o['id'] == 'true-preferred-lender-credit')
             self.assertEqual('historical', true_credit['kind'])
@@ -170,7 +172,7 @@ class DailyReviewTests(unittest.TestCase):
             self.assertEqual(2, len(mi_cards))
             self.assertTrue(all(o['end'] == '2026-12-01' and o['close'] == '2026-12-31' for o in mi_cards))
             self.assertEqual(1, client_ids.count('eastwood-charlotte-appliance-package-11-current'))
-            self.assertEqual(1, index.count('id="offer-eastwood-charlotte-appliance-package-11-current"'))
+            self.assertNotIn('id="offer-eastwood-charlotte-appliance-package-11-current"', index)
             meritage_history = next(
                 offer for offer in client_offers
                 if offer['id'] == 'meritage-charlotte-flex-cash-current-nov20'
@@ -182,8 +184,8 @@ class DailyReviewTests(unittest.TestCase):
             self.assertEqual(1, index.count('id="offer-smith-paw-vip-pricing-current"'))
             self.assertIn('Up to $16,000 closing costs + move-in package', index)
             self.assertEqual(1, client_ids.count('eastwood-charlotte-move-in-package'))
-            self.assertEqual('The Fairways at Springlake', next(
-                offer['c'] for offer in client_offers
+            self.assertEqual('historical', next(
+                offer['kind'] for offer in client_offers
                 if offer['id'] == 'eastwood-charlotte-appliance-package-11-current'
             ))
 
@@ -228,8 +230,8 @@ class DailyReviewTests(unittest.TestCase):
                 offer for offer in client_offers
                 if offer['id'] == 'pulte-mallard-park-arm'
             )
-            self.assertIn('6.012%–6.033% APR', pulte['offer'])
-            self.assertEqual(6.012, pulte['apr'])
+            self.assertIn('6.033% APR', pulte['offer'])
+            self.assertEqual(6.033, pulte['apr'])
 
             for offer_id in {
                 'eastwood-blythe-flex1000-nov26',
@@ -267,6 +269,11 @@ class DailyReviewTests(unittest.TestCase):
             self.assertEqual(1, client_ids.count('david-weekley-charlotte-city-status-nov20'))
             self.assertEqual(1, client_ids.count('mi-home-sweet-fha'))
             self.assertEqual(1, client_ids.count('mi-home-sweet-arm'))
+            self.assertEqual(1, client_ids.count('mi-lower-payments-fha-jan6'))
+            self.assertEqual(1, client_ids.count('mi-lower-payments-closing-jan6'))
+            self.assertEqual(1, index.count('id="offer-mi-lower-payments-fha-jan6"'))
+            self.assertEqual(1, index.count('id="offer-mi-lower-payments-closing-jan6"'))
+            self.assertNotIn('id="offer-david-weekley-charlotte-40k-current"', index)
             self.assertEqual(1, client_ids.count('mattamy-charlotte-community-status-dec1'))
             self.assertEqual(1, index.count('id="offer-mattamy-charlotte-community-status-dec1"'))
 
