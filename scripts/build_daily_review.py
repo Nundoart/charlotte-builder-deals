@@ -88,7 +88,7 @@ if 'id="coverage-drh"' not in index:
     )
 index = re.sub(
     r'(<a id="coverage-drh"[^>]*>.*?<b>D\.R\. Horton</b><br><small>).*?(</small></a>)',
-    r'\g<1>30 inventory communities · 254 inventory homes; broader regional directory separately shows 350\g<2>',
+    r'\g<1>30 inventory communities · 252 inventory homes; broader regional directory separately shows 350\g<2>',
     index,
     count=1,
     flags=re.S,

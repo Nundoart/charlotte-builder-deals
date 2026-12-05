@@ -133,7 +133,7 @@ class DailyReviewTests(unittest.TestCase):
             self.assertEqual('2026-11-30', mattamy['mattamy-black-friday-appliances-nov30']['end'])
             self.assertEqual('2026-12-31', mattamy['mattamy-black-friday-appliances-nov30']['close'])
 
-            self.assertIn('Reviewed December 3, 2026', index)
+            self.assertIn('Reviewed December 4, 2026', index)
             self.assertIn("function isExpired(d,at=today()){return d.kind!=='official'||(!!d.end&&d.end<at)}", index)
 
             lennar = next(o for o in snapshot['offers'] if o['id'] == 'lennar-black-friday-nov23-nov29-rate')
@@ -146,13 +146,13 @@ class DailyReviewTests(unittest.TestCase):
             self.assertNotIn('id="offer-lennar-black-friday-nov23-nov29-rate"', index)
 
             weekley_status = next(o for o in snapshot['offers'] if o['id'] == 'david-weekley-charlotte-city-status-nov20')
-            self.assertIn('3 Now Selling', weekley_status['offer'])
-            self.assertIn('3 Coming Soon', weekley_status['offer'])
-            self.assertIn('1 Final Opportunities', weekley_status['offer'])
+            self.assertIn('5 Now Selling', weekley_status['offer'])
+            self.assertIn('2 Coming Soon', weekley_status['offer'])
+            self.assertIn('no current Final Opportunities', weekley_status['offer'])
 
             dr_status = next(o for o in snapshot['offers'] if o['id'] == 'drhorton-charlotte-community-status')
-            self.assertIn('254 inventory homes', dr_status['offer'])
-            self.assertIn('30 inventory communities · 254 inventory homes · regional directory 350 homes', index)
+            self.assertIn('252 inventory homes', dr_status['offer'])
+            self.assertIn('30 inventory communities · 252 inventory homes · regional directory 350 homes', index)
 
             tri_status = next(o for o in snapshot['offers'] if o['id'] == 'tripointe-charlotte-community-status-nov20')
             self.assertIn('15 available communities', tri_status['offer'])
@@ -230,8 +230,9 @@ class DailyReviewTests(unittest.TestCase):
                 offer for offer in client_offers
                 if offer['id'] == 'pulte-mallard-park-arm'
             )
-            self.assertIn('6.033% APR', pulte['offer'])
-            self.assertEqual(6.033, pulte['apr'])
+            self.assertIn('5.997%–6.033% APR', pulte['offer'])
+            self.assertIn('savings up to $20,000', pulte['offer'])
+            self.assertEqual(5.997, pulte['apr'])
 
             for offer_id in {
                 'eastwood-blythe-flex1000-nov26',
